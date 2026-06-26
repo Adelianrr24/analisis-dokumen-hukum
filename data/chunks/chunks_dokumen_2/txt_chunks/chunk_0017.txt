@@ -1,0 +1,37 @@
+======================================================================
+CHUNK ID          : chunk_0017
+NOMOR URUT GLOBAL : 17
+PERDA             : No. 1 Tahun 1998
+ZONA              : ISI
+BAB               : BAB VIII — KETENTUAN PENYIDIKAN
+PASAL             : Pasal 14
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 226
+======================================================================
+
+Pasal 14 (1) Selain oleh Pejabat Penyidik Umum, Penyidikan atas tindak pidana sebagaimana dimaksud dalam Peraturan Daerah ini, dilakukan oleh Pejabat Penyidik Pegawai Negeri Sipil dilakukan Pemerintah Daerah yang pengangkatannya telah ditetapkan sesuai dengan Peraturan Perundangundangan yang berlaku ; (2) Dalam melakukan tugas penyidikan, para pejabat sebagamana dimaksud ayat (1) Pasal ini berwenang : a.
+Menerima laporan atau pengaduan dari seseorang tentang adanya tindal Pidana ; b.
+Melakukan tindak Pidana pertama pada saat itu ditempat kejadian dan melakukan pemeriksaan ; c.
+Menyuruh berhenti seseorang tersangka dan memriksa tanda pengenal tersangka ; d.
+Melakukan penyitaan benda atau surat ; e.
+Mengambil penyitaan benda atau surat ; f.
+Memanggil orang untuk didengar dan diperiksa sebagai tersangka atau saksi ; g.
+Mendatangkan orang ahli yang duperlukan dalam hubungannya dengan pemeriksaan acara ; h.
+Mengadakan penghentian Penyidikan setelah mendapat petunjuk dari penyidik bahwa tidak terdapat cukup bukti atau peristiwa tersebut bukan merupakan tindak pudana dan selanjutnya melalui penyidik memberitahukan hal tersebut tersebut kepada penuntut umum, tersangka atau keluarganya ; i.
+Mengadakan tindakan lain menurut Hukum yang dapat dipertanggungjawabkan ; (3) Penyidik Pegawai Negeri Sipil membuat berita acara setiap tindakan tentang ; a.
+Pemeriksaan Perkara ; b.
+Pemasukan Rumah ; c.
+Penyitaan Benda ; d.
+Pemeriksaan Surat ; e.
+Pemeriksaan Saksi ; f.
+Pemeriksaan ditempat kejadian.
+(4) Berita acara dimaksud ayat (3) Pasal ini dilimpahkan kepada penuntut Umum melalui Penyidik POLRI.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

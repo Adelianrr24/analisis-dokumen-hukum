@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0009
+NOMOR URUT GLOBAL : 9
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB V — PEMBENTUKAN RT
+PASAL             : Pasal 6
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 16
+======================================================================
+
+Pasal 6 (1) Di Kelurahan dibentuk RT sesuai kebutuhan masyarakat yang ditetapkan Lurah dengan diketahi Camat.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

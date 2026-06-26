@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0005
+NOMOR URUT GLOBAL : 5
+PERDA             : No. 2 Tahun 1964
+ZONA              : ISI
+BAB               : BAB I — HARI JADI DAN PERINGATAN
+PASAL             : Pasal 2
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 11
+======================================================================
+
+Pasal 2 Hari jadi Kota Makassar ditetapkan tanggal 9 Nopember 1607.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0030
+NOMOR URUT GLOBAL : 30
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB VIII — PENGURANGAN, KERINGANAN DAN
+PASAL             : Pasal 28
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 34
+======================================================================
+
+Pasal 28 (1) Walikota, berdasarkan permohonan Wajib Pajak, dapat memberikan pengurangan, keringanan, dan pembebasan pajak.
+(2) Tatacara pemberian pengurangan, keringanan, dan pembebasan pajak sebagaimana dimaksud pada ayat (1) dalam Pasal ini ditetapkan oleh Walikota.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,31 @@
+======================================================================
+CHUNK ID          : chunk_0002
+NOMOR URUT GLOBAL : 2
+PERDA             : No. 22 Tahun 1999
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Mengingat
+JUMLAH TOKEN      : 284
+======================================================================
+
+1.
+Undang-Undang nomor 29 Tahun 1959 tentang Pembentukan Daerah-Daerah Tingkat II di Sulawesi Selatan (Lembaran Negara Republik Indonesia Tahun 1959 Nomor 74, Tambahan Lembaran Negara republik Indonesia Nomor 1822); 2.
+Undang-Undang Nomor 8Tahun 1974 tentang Pokok-Pokok Kepegawaian (Lembaran Negara republik Indonesia Tahun 1974 Nomor 55, Tambahan Lembaran Negara Republik Indonesia Nomor 3041) sebagaimana telah diubah dengan Undang-Undang Nomor 43 Tahun 1999 nomor 169, Tambahan Lembaran Negara Republik Indonesia Nomor 3839; 3.
+Undang-Undang Nomor 2 Tahun 1989 tentang Sistem Pendidikan nasional; 4.
+Undang-undang Nomor 22 Tahun 1999 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia tahun 1959 Nomor 60, Tambahan Lembaran Negara republik indonesianomor 3839); 5.
+Undang-Undang Nomor 25 Tahun 1999 tentang Perimbangan Keuangan Antara Pemerintah Pusat dan Daerah (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 72, Tambahan Lembaran Negara Republik Indonesia Nomor 3484); 6.
+Pereturan Pemerintah Nomor 51 Tahun 1971 tentang Perubahan Batas-batas daerah Kotamadya Makassar dan kabupaten Gowa, Maros, dan Pangkajene dan Kepulauan dalam Lingkungan daerah Propinsi Sulawesi selatan (Lembaran Negara Republik Indonesia Tahun 1971 Nomor 65, Tambahan Lembaran Negara Republik Indonesia nomor 2970); 7.
+Peraturan Pemerintah Nomor 86 Tahun 1999 tentang Perubahan Nama Kota Ujung Pandang menjadi kota Makassar dalam wilayah propinsi Sulawesi selatan (Lembaran Negara Republik Indonesia Tahun 1999 nomor 193); 8.
+Peraturan pemerintah Nomor 25 Tahun 2000 tentang Kewenangan Pemerintah dan Kewenangan Propinsi Sebagai Daerah Otonom (Lembaran Negara Republik Indonesia tahun 2000 Nomor 54, Tambahan Lembaran Negara Republikm Indonesia Nomor 3952); 9.
+Keputusan Republik Indonesia Nomor 44 Tahun 1999 tentang teknik Penyusunan Peraturan Perundang-undangan dan Bentuk rancangan undang-Undang, rancangan peraturan pemerintah, dan rancangan keputusan presiden (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 70); 10.
+Keputusan Presiden Republik Indonesia Nomor 49 Tahun 2001 tentang Penataan Lembaga Ketahanan Masyarakat desa atau sebutan lain;
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

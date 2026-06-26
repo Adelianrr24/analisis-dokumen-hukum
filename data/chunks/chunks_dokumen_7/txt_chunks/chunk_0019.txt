@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0019
+NOMOR URUT GLOBAL : 19
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB XII — SUMBER DANA
+PASAL             : Pasal 16
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 35
+======================================================================
+
+Pasal 16 (1) Penggunaan dana dimaksud Pasal 15 digunakan untuk kegiatan rutin dan kegiatan pembangunan.
+(2) Kegiatan rutin dimaksud ayat (1) Pasal ini menggunakan dana setinggitingginya 40% dari dana yang diperoleh sebagaimana dimaksud Pasal 15.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

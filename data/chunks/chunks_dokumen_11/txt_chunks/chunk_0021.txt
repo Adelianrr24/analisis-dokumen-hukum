@@ -1,0 +1,25 @@
+======================================================================
+CHUNK ID          : chunk_0021
+NOMOR URUT GLOBAL : 21
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB VI — TATA CARA PEMBAYARAN DAN PENAGIHAN
+PASAL             : Pasal 19
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 135
+======================================================================
+
+Pasal 19 (1) Pembayaran pajak harus dilakukan sekaligus atau lunas.
+(2) Walikota dapat memberikan persetujuan kepada wajib pajak untuk mengangsur pajak terutang dalam kurun waktu tertentu setelah memenuhi syarat yang ditetapkan dalam Keputusan Walikota.
+(3) Angsuran pembayaran pajak sebagaimana dimaksud pada ayat (2) dalam Pasal ini, harus dilakukan secara teratur dan berturut-turut dengan dikenakan bunga sebesar 2 % (dua persen) sebulan dari jumlah pajak yang belum atau kurang bayar.
+(4) Walikota dapat memberikan persetujuan kepada wajib pajak untuk menunda pembayaran pajak sampai batas waktu yang ditentukan setelah memenuhi persyaratan yang ditentukan dengan dikenakan bunga sebesar 2 % (dua persen) sebulan dari jumlah pajak yang belum atau kurang bayar.
+(5) Persyaratan untuk dapat mengangsur dan menunda pembayaran serta tatacara pembayaran angsuran dan penundaan sebagaimana dimaksud pada ayat (2) dan ayat (4) dalam Pasal ini, ditetapkan Walikota.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

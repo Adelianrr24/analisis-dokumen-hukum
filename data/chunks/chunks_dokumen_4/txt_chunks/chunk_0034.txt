@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0034
+NOMOR URUT GLOBAL : 34
+PERDA             : No. 28 Tahun 2009
+ZONA              : ISI
+BAB               : BAB XVI — KETENTUAN PENUTUP
+PASAL             : Pasal 30
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 57
+======================================================================
+
+Pasal 30 (1) Dengan berlakunya Peraturan Daerah ini, maka Peraturan Daerah Kotamadya Daerah Tingkat II Ujung Pandang Nomor 14 Tahun 1999 tentang Retribusi Pelayanan Persampahan/Kebersihan (Lembaran Daerah Kotamadya Daerah Tingkat II Ujung Pandang Nomor 14 Tahun 1999 Seri B Nomor 4), dicabut dan dinyatakan tidak berlaku.
+(2) Ketentuan lebih lanjut mengenai tehnis pelaksanaannya, diatur dengan Peraturan Walikota.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

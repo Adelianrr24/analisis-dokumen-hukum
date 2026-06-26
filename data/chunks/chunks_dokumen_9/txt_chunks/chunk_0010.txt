@@ -1,0 +1,28 @@
+======================================================================
+CHUNK ID          : chunk_0010
+NOMOR URUT GLOBAL : 10
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB IV — PEMBERIAN BANTUAN HUKUM
+PASAL             : Pasal 6
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 76
+======================================================================
+
+Pasal 6 (1) Pemerintah Daerah dalam memberikan bantuan hukum sebagaimana dimaksud dalam Pasal 5 menunjuk lembaga bantuan hukum atau organisasi kemasyarakatan yang memberi pelayanan bantuan hukum harus memenuhi syarat: a.
+berbadan hukum; b.
+terakreditasi; c.
+memiliki kantor atau sekretariat yang tetap di Daerah; d.
+memiliki pengurus; dan e.
+memiliki program bantuan hukum.
+(2) Penunjukan Lembaga Bantuan Hukum sebagaimana dimaksud pada ayat (2) dituangkan dalam bentuk perjanjian pelaksanaan Bantuan Hukum.
+Bagian Kedua Tata Cara Pemberian Bantuan Hukum
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

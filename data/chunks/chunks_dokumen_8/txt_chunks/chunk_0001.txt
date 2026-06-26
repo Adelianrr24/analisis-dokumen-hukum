@@ -1,0 +1,24 @@
+======================================================================
+CHUNK ID          : chunk_0001
+NOMOR URUT GLOBAL : 1
+PERDA             : No. 2 Tahun 2006
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Menimbang
+JUMLAH TOKEN      : 140
+======================================================================
+
+a.
+bahwa dengan memperhatikan peningkatan aktifitas pengusaha kecil menengah di Kota Makassar yang melakukan kegiatan usaha memperdagangkan barang bekas layak pakai yang berasal dari luar Kota Makassar, maka guna tertib dan bermanfaatnya kegiatan usaha dimaksud dalam pemenuhan kebutuhan masyarakat Kota Makassar, khususnya pada ketersediaan lapangan kerja dan sandang perlu dilakukan pengaturan; b.
+bahwa untuk maksud tersebut pada huruf a di atas, perlu dilakukan pengaturan berupa pebinaan, pengendalian dan pengawasan kepada pengusaha kecil menengah yang melakukan kegiatan usaha memperdagangkan barang bekas layak pakai yang berasal dari luar Kota Makassar agar barang bekas layak pakai dimaksud tidak menimbukan dampak yang merugikan baik terhadap kesehatan, sektor industri garmen, ketertiban dan keindahan di Kota Makassar; c.
+bahwa sehubungan dengan hal tersebut pada huruf a dan b diatas, perlu ditetapkan Peraturan Daerah tentang pengaturan perdagangan barang bekas layak pakai yang berasal dari luar Kota Makassar;
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

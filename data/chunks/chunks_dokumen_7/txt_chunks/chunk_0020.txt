@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0020
+NOMOR URUT GLOBAL : 20
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB XII — SUMBER DANA
+PASAL             : Pasal 17
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 18
+======================================================================
+
+Pasal 17 Pertanggungjawaban pengguna dana sebagaimana dimaksud Pasal 16, dilakukan pengurus kepada warga masyarakat di wilahnya setiap tahun.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

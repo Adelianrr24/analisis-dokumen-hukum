@@ -1,0 +1,20 @@
+{
+  "file_input": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/data/dokumen perda/perda_05.pdf",
+  "metadata": {
+    "jenis": "Peraturan Daerah",
+    "instansi": "WALIKOTA MAKASSAR",
+    "nomor": "5",
+    "tahun": "1986",
+    "tentang": "PENYERTAAN MODAL PEMERINTAH DAERAH KOTAMADYA DAERAH TINGKAT II UJUNG PANDANG DALAM PENDIRIAN PERUSAHAAN PERSEROAN (PERSERO) KAWASAN INDUSTRI UJUNG PANDANG BAGIAN HUKUM SEKRETARIAT DAERAH KOTA MAKASSAR TAHUN 1986 LEMBARAN DAERAH KOTA MAKASSAR NOMOR 3 TAHUN 1987 SERI D NOMOR 2 PERATURAN DAERAH KOTAMADYA DAERAH TINGKAT II UJUNG PANDANG NOMOR : 5 TAHUN 1986 TENTANG PENYERTAAN MODAL PEMERINTAH DAERAH KOTAMADYA DAERAH TINGKAT II UJUNG PANDANG DALAM PENDIRIAN PERUSAHAAN PERSEROAN (PERSERO) KAWASAN INDUSTRI UJUNG PANDANG"
+  },
+  "total_unit": 8,
+  "total_chunk": 9,
+  "rata_token": 121.1,
+  "min_token": 20,
+  "maks_token": 437,
+  "output": {
+    "json": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/chunks_lengkap.json",
+    "csv": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/chunks_ringkas.csv",
+    "txt_dir": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/txt_chunks"
+  }
+}

@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0026
+NOMOR URUT GLOBAL : 26
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB VI — ANGGARAN BANTUAN HUKUM
+PASAL             : Pasal 22
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 22
+======================================================================
+
+Pasal 22 Walikota atau pejabat yang ditunjuk menyusun dan menyampaikan laporan realisasi penyelenggaraan Bantuan Hukum kepada DPRD pada setiap akhir tahun anggaran.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

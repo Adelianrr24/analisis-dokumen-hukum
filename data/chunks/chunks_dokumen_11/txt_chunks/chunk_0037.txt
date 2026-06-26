@@ -1,0 +1,31 @@
+======================================================================
+CHUNK ID          : chunk_0037
+NOMOR URUT GLOBAL : 37
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB XII — PENGEMBALIAN KELEBIHAN PEMBAYARAN PAJAK
+PASAL             : Pasal 34
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 199
+======================================================================
+
+Pasal 34 (1) Wajib Pajak dapat mengajukan permohonan pengembalian kelebihan pembayaran pajak kepada Walikota atau Pejabat secara tertulis dengan menyebutkan sekurang-kurangnya.
+1.a.
+Nama dan Alamat Wajib Pajak; 1.b.
+Masa Pajak; 1.c.
+Besarnya kelebihan pembayaran pajak; 1.d.
+Alasan yang jelas.
+(2) Walikota atau Pejabat dalam jangka waktu paling lama 12 (dua belas) bulan sejak diterimanya permohonan kelebihan pembayaran pajak sebagaimana dimaksud pada ayat (1) dalam Pasal ini, harus memberikan keputusan.
+(3) Apabila jangka waktu sebagaimana pada ayat (2) dalam Pasal ini dilampaui, dan Walikota atau Pejabat tidak memberikan keputusan, permohonan pengembalian kelebihan pembayaran pajak dianggap dikabulkan dan Surat Ketetapan Pajak Daerah Lebih Bayar harus diterbitkan dalam jangka waktu paling lama 1 (satu) bulan.
+(4) Apabila Wajib Pajak mempunyai utang pajak lainnya, kelebihan pembayaran pajak sebagaimana dimaksud pada ayat (2) dalam Pasal ini langsung diperhitungkan untuk melunasi terlebih dahulu utang pajak dimaksud.
+(5) Pengembalian kelebihan pembayaran pajak dilakukan dalam waktu paling lama 2 (dua) bulan sejak diterbitkannya SKPDLB dengan menerbitkan Surat Perintah Membayar Kelebihan Pajak (SPMKP).
+(6) Apabila pengembalian kelebihan pembayaran pajak dilakukan setelah lewat jangka waktu 2 (dua) bulan sejak diterbitkannya SKPDLB, Kepala Daerah atau Pejabat memberikan imbalan bunga sebesar 2 % (dua persen) sebulan atas keterlambatan pembayaran kelebihan pajak.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

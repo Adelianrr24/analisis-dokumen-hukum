@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0001
+NOMOR URUT GLOBAL : 1
+PERDA             : No. 10 Tahun 2006
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Menimbang
+JUMLAH TOKEN      : 35
+======================================================================
+
+bahwa dalam rangka tertib administrasi bantuan keuangan kepada Partai Politik sesuai dengan Peraturan Pemerintah Nomor 29 Tahun 2005 tentang Bantuan Keuangan Kepada Partai Politik perlu Menetapkan Peraturan Daerah Kota Makassar tentang Bantuan Keuangan Partai Politik.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

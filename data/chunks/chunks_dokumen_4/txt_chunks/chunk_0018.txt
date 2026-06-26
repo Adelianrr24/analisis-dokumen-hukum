@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0018
+NOMOR URUT GLOBAL : 18
+PERDA             : No. 28 Tahun 2009
+ZONA              : ISI
+BAB               : BAB VI — PENENTUAN PEMBAYARAN, TEMPAT PEMBAYARAN, ANGSURAN DAN
+PASAL             : Pasal 14
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 46
+======================================================================
+
+Pasal 14 (1) Pembayaran retribusi Pelayanan Persampahan/Kebersihan tidak dapat diangsur.
+(2) Dalam keadaan tertentu dapat dilakukan penundaan pembayaran yang didasarkan permohonan penundaan pembayaran dari wajib retribusi kepada Walikota.
+(3) Ketentuan lebih lanjut mengenai penundaan pembayaran sebagaimana dimaksud pada ayat (2), diatur lebih lanjut dengan Peraturan Walikota.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

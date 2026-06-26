@@ -1,0 +1,26 @@
+======================================================================
+CHUNK ID          : chunk_0020
+NOMOR URUT GLOBAL : 20
+PERDA             : No. 28 Tahun 2009
+ZONA              : ISI
+BAB               : BAB VIII — PEMUNGUTAN RETRIBUSI
+PASAL             : Pasal 16
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 71
+======================================================================
+
+Pasal 16 (1) Pemungutan Retribusi tidak dapat diborongkan.
+(2) Retribusi dipungut dengan menggunakan SKRD atau dokumen lain yang dipersamakan.
+(3) Dokumen lain yang dipersamakan sebagaimana dimaksud ayat (2) dapat berupa karcis, kupon, dan kartu langganan.
+(4) Pengawasan terhadap penggunaan berupa karcis, kupon dan kartu langganan sebagaimana dimaksud ayat (3) dilakukan oleh pejabat yang ditunjuk untuk itu.
+(5) Tata cara pemungutan retribusi , diatur dengan Peraturan Walikota.
+Bagian Kedua Tata Cara Pembayaran
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

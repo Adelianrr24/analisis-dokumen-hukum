@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0003
+NOMOR URUT GLOBAL : 3
+PERDA             : No. 2 Tahun 1964
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Memutuskan
+JUMLAH TOKEN      : 12
+======================================================================
+
+Menetapkan : PERATURAN DAERAH KOTA MAKASSAR TENTANG PENETAPAN HARI JADI KOTA MAKASSAR
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0015
+NOMOR URUT GLOBAL : 15
+PERDA             : No. 2 Tahun 2006
+ZONA              : ISI
+BAB               : BAB VII — STRUKTUR DAN BESARNYA TARIF RETRIBUSI
+PASAL             : Pasal 11
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 15
+======================================================================
+
+Pasal 11 Masa retribusi terutang adalah pada saat ditetapkannya SKRD atau dokumen lain yang dipersamakan.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

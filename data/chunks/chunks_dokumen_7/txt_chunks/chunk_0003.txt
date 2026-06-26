@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0003
+NOMOR URUT GLOBAL : 3
+PERDA             : No. 22 Tahun 1999
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Memutuskan
+JUMLAH TOKEN      : 16
+======================================================================
+
+Menetapkan : PERATURAN DAERAH KOTA MAKASSAR TENTANG PEDOMAN PEMBENTUKAN LEMBAGA PEMBERDAYAAN MASYARAKAT DALAM DAERAH KOTA MAKASSAR
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,45 @@
+======================================================================
+CHUNK ID          : chunk_0014
+NOMOR URUT GLOBAL : 14
+PERDA             : No. 10 Tahun 2006
+ZONA              : PENUTUP
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Pengesahan
+JUMLAH TOKEN      : 217
+======================================================================
+
+keuangan tersebut dari Kas Daerah Kota Makassar melalui rekening Bank Partai Politik ..
+Berita Acara serah terima di dinyatakan sah setelah Cop SPM Giro Bak dari Kas Daerah Propinsi Sulawesi Selatan diterima oleh DPD Partai yang bersangkutan.
+Pihak Kedua Pihak Pertama DPD Partai An.
+Walikota Makassar Ketua Kepala Kantor Kesatuan Bangsa (.) (..) Bendahara () WAKIL WALIKOTA MAKASSAR H.
+A.
+HERRY ISKANDAR LAMPIRAN III : PERATURAN DAERAH KOTA MAKASSAR NOMOR : 10 TAHUN 2006 TANGGAL : 3 OKTOBER 2006 KOP SURAT PARTAI POLITIK LAPORAN PENGGUNAAN BANTUAN KEUANGAN PARTAI POLITIK TAHUN ANGGARAN Kegiatan : Administrasi dan / atau Sekretariat Pelaksanaan Audit : Tgl ..
+Bln .....
+Thn ..
+Nama Partai Politik : NPWP : Nomor Rekening : Alamat : Jumlah Kursi : Jumlah Dana : Rp.
+Makassar, ..
+K e p a d a Yth.
+Walikota Makassar Di MAKASSAR Bersama ini disampaikan laporan penggunaan dana bantuan keuangan Partai Politik sebagai berikut : NO JENIS BELANJA JUMLAH UANG KETERANGAN 1 2 3 4 1.
+Honorarium 2.
+Uang Lembur 3.
+Administrasi Umum 4.
+Langganan Daya dan Jasa 5.
+Pos dan Giro 6.
+Pemeliharaan Gedung 7.
+Peneliharaan Data dan Arsip 8.
+Biaya Perjalanan 9.
+Komputer 10.
+Mesin Tik 11.
+Maubiler Kantor Terbilang : BENDAHARA KETUA (..) (.) Telah diaudit oleh Badan Pemeriksa Keuangan (..) WAKIL WALIKOTA MAKASSAR H.
+A.
+HERRY ISKANDAR
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

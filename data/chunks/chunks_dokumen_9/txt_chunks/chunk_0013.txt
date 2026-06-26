@@ -1,0 +1,25 @@
+======================================================================
+CHUNK ID          : chunk_0013
+NOMOR URUT GLOBAL : 13
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB V — Pemberian Bantuan Hukum Secara Litigasi dan Nonlitigasi
+PASAL             : Pasal 9
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 50
+======================================================================
+
+Pasal 9 Pemberian Bantuan Hukum secara Litigasi dilakukan dengan cara: a.
+pendampingan dan/atau menjalankan kuasa yang dimulai dari tingkat penyidikan, dan penuntutan; b.
+pendampingan dan/atau menjalankan kuasa dalam proses pemeriksaan di persidangan; atau c.
+pendampingan dan/atau menjalankan kuasa terhadap Penerima Bantuan Hukum di Pengadilan Tata Usaha Negara.
+Bagian Kedua Nonlitigasi
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

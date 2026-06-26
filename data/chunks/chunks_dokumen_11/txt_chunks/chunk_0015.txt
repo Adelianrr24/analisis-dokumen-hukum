@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0015
+NOMOR URUT GLOBAL : 15
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB V — MASA DAN KEWAJIBAN PAJAK
+PASAL             : Pasal 13
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 13
+======================================================================
+
+Pasal 13 Masa pajak adalah jangka waktu yang lamanya 1 (satu) bulan takwin.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

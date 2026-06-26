@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0013
+NOMOR URUT GLOBAL : 13
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB VIII — PENGURUS
+PASAL             : Pasal 10
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 43
+======================================================================
+
+Pasal 10 (1) Pengurus LPM dipilih dengan system perwakilann oleh Pengurus RT dan RW berdasarkan musyawarah mufakat.
+(2) Apabila musyawarah mufakat dimaksud ayat (1) Pasal ini tidak dap[at terialisir, keputusan di ambil berdasarkan suara terbanyak (separuh tambah satu dari jumlah peserta rapat pemilihan).
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

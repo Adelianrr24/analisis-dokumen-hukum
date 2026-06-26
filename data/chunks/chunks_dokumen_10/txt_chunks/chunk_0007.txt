@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0007
+NOMOR URUT GLOBAL : 7
+PERDA             : No. 14 Tahun 1992
+ZONA              : ISI
+BAB               : BAB II — NAMA DAN LOKASI
+PASAL             : Pasal 4
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 15
+======================================================================
+
+Pasal 4 Selain Kawasan tersebut Pasal 2 Peraturan Daerah ini dilarang mendirikan usaha pergudangan baru.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

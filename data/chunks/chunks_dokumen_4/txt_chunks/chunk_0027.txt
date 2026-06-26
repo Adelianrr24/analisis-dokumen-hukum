@@ -1,0 +1,27 @@
+======================================================================
+CHUNK ID          : chunk_0027
+NOMOR URUT GLOBAL : 27
+PERDA             : No. 28 Tahun 2009
+ZONA              : ISI
+BAB               : BAB X — PENGEMBALIAN KELEBIHAN PEMBAYARAN
+PASAL             : Pasal 23
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 173
+======================================================================
+
+Pasal 23 (1) Atas kelebihan pembayaran Retribusi, Wajib Retribusi dapat mengajukan permohonan pengembalian kepada Walikota.
+(2) Walikota dalam jangka waktu paling lama 6 (enam) bulan, sejak diterimanya permohonan pengembalian kelebihan pembayaran Retribusi sebagaimana dimaksud pada ayat (1), harus memberikan keputusan.
+(3) Apabila jangka waktu sebagaimana dimaksud pada ayat (2) dan ayat (3) telah dilampaui dan Walikota tidak memberikan suatu keputusan, permohonan pengembalian pembayaran Retribusi dianggap dikabulkan dan SKPDLB atau SKRDLB harus diterbitkan dalam jangka waktu paling lama 1 (satu) bulan.
+(4) Apabila Wajib Retribusi mempunyai utang Retribusi lainnya, kelebihan pembayaran Retribusi sebagaimana dimaksud pada ayat (1) langsung diperhitungkan untuk melunasi terlebih dahulu utang Retribusi tersebut.
+(5) Pengembalian kelebihan pembayaran Retribusi sebagaimana dimaksud pada ayat (1) dilakukan dalam jangka waktu paling lama 2 (dua) bulan sejak diterbitkannya SKPDLB atau SKRDLB.
+(6) Jika pengembalian kelebihan pembayaran Retribusi dilakukan setelah lewat 2 (dua) bulan, Walikota memberikan imbalan bunga sebesar 2 % (dua persen) sebulan atas keterlambatan pembayaran kelebihan pembayaran Retribusi.
+(7) Tata cara pengembalian kelebihan pembayaran Retribusi sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Walikota.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

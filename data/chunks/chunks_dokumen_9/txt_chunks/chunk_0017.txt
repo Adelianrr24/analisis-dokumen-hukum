@@ -1,0 +1,24 @@
+======================================================================
+CHUNK ID          : chunk_0017
+NOMOR URUT GLOBAL : 17
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB VI — ANGGARAN BANTUAN HUKUM
+PASAL             : Pasal 13
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 98
+======================================================================
+
+Pasal 13 (1) Walikota atau pejabat yang ditunjuk melakukan pemeriksaan terhadap berkas pengajuan rencana Anggaran Penyelenggaraan Bantuan Hukum.
+(2) Dalam hal pengajuan rencana Anggaran Penyelenggaraan Bantuan Hukum belum memenuhi persyaratan, Walikota atau pejabat yang ditunjuk mengembalikan berkas kepada Pemberi Bantuan Hukum untuk dilengkapi atau diperbaiki.
+(3) Dalam hal pengajuan rencana Anggaran Penyelenggaraan Bantuan Hukum telah memenuhi persyaratan, Walikota atau pejabat yang ditunjuk memberikan pernyataan secara tertulis mengenai kelengkapan persyaratan.
+(4) Walikota atau pejabat yang ditunjuk memberitahukan hasil pemeriksaan berkas pengajuan rencana Anggaran Penyelenggaraan Bantuan Hukum dalam waktu paling lama 14 (empat belas) hari kerja terhitung sejak berkas diterima.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

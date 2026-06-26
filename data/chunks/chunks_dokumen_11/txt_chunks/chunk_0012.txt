@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0012
+NOMOR URUT GLOBAL : 12
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB IV — WILAYAH DAN TATA CARA PEMUNGUTAN
+PASAL             : Pasal 10
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 55
+======================================================================
+
+Pasal 10 (1) Tatacara penerbitan SKPD dan atau dokumen lain yang dipersamakan, STPD, Surat Keputusan Pembetulan, dan Surat Keputusan Keberatan sebagaimana dimaksud dalam Pasal 9 ayat (2) dan ayat (4) diatur dengan Keputusan Walikota.
+(2) Tatacara pengisian dan penyampaian SPPD, penerbitan SKPDKB atau SKKPDKBT sebagaimana dimaksud dalam Pasal 9 ayat (3) diatur dengan Keputusan Walikota.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

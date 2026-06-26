@@ -1,0 +1,25 @@
+======================================================================
+CHUNK ID          : chunk_0003
+NOMOR URUT GLOBAL : 3
+PERDA             : No. 5 Tahun 1986
+ZONA              : ISI
+BAB               : BAB I — KETENTUAN UMUM
+PASAL             : Pasal 1
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 62
+======================================================================
+
+Pasal 1 Dalam Peraturan Daerah ini, yang dimaksud dengan : a.
+Pemerintah Daerah adalah Pemerintah Kotamadya daerah Tingkat II Ujung pandang; b.
+Daerah adalah Kotamadya daerah Tingkat II Ujung pandang; c.
+Walikotamadya Kepala Daerah adalah Walikotamadya Kepala daerah Tingkat II Ujung Pandang; d.
+PERSERO adalah Perusahaan Perseroan dalam bidang Kawasan Indoustri Ujung Pandang yang didirikan berdasarkan Peraturan Pemerintah No 4 Tahun 1986;
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

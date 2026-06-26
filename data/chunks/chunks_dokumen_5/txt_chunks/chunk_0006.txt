@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0006
+NOMOR URUT GLOBAL : 6
+PERDA             : No. 5 Tahun 1986
+ZONA              : ISI
+BAB               : BAB IV — PELAKSANAAN PENYERTAAN MODAL
+PASAL             : Pasal 4
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 31
+======================================================================
+
+Pasal 4 Pelaksanaan penyertaan Modal Pemerintah Daerah dalam Persero dikuasakan kepada Walikotamadya untuk melaksanakan penyertaan Modal Pemerintah Daerag berdasarkan ketentuan Peraturan Pemerintah Daerah berdasarkan ketentuan Peraturan Pemerintah No 4 Tahun 1986.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

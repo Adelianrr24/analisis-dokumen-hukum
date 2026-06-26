@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0004
+NOMOR URUT GLOBAL : 4
+PERDA             : No. 7 Tahun 2015
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Memutuskan
+JUMLAH TOKEN      : 9
+======================================================================
+
+Menetapkan : PERATURAN WALIKOTA MAKASSAR TENTANG PENYELENGGARAAN BANTUAN HUKUM.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

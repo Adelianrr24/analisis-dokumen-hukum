@@ -1,0 +1,24 @@
+======================================================================
+CHUNK ID          : chunk_0017
+NOMOR URUT GLOBAL : 17
+PERDA             : No. 28 Tahun 2009
+ZONA              : ISI
+BAB               : BAB VI — PENENTUAN PEMBAYARAN, TEMPAT PEMBAYARAN, ANGSURAN DAN
+PASAL             : Pasal 13
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 74
+======================================================================
+
+Pasal 13 (1) Retibusi Pelayanan Persampahan/Kebersihan dibayarkan berdasarkan SKRD (Surat Ketetapan Retribusi Daerah) yang diterbitkan oleh Pemerintah Daerah.
+(2) Pembayaran retribusi dilakukan oleh wajib retribusi melalui petugas pemungut yang ditetapkan dengan Keputusan Walikota.
+(3) Penyetoran dilakukan oleh petugas pemungut kepada bendahara penerimaan SKRD pengelola untuk selanjutnya disetorkan ke Kas Daerah.
+(4) Tata cara pembayaran, pemungutan dan penyetoran retribusi sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3), diatur lebih lanjut dengan Peraturan Walikota.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

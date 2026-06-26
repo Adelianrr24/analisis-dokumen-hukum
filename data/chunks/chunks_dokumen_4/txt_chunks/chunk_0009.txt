@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0009
+NOMOR URUT GLOBAL : 9
+PERDA             : No. 10 Tahun 2006
+ZONA              : ISI
+BAB               : BAB VII — LAPORAN PENGGUNAAN BANTUAN KEUANGAN
+PASAL             : Pasal 7
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 44
+======================================================================
+
+Pasal 7 (1) Laporan penggunaan bantuan disampaikan oleh Pengurus DPD kepada Walikota melaui Kepala Kantor Kesatuan Bangsa; (2) Laporan penggunaan bantuan sebagaimana dimaksud pada ayat (1), disampaikan setelah terlebih dahulu diaudit oleh Badan Pemeriksa Keuangan (BPK) dan tembusannya disampaikan kepada Ketua Komisi Pemilihan Umum.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0001
+NOMOR URUT GLOBAL : 1
+PERDA             : No. 14 Tahun 1992
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Menimbang
+JUMLAH TOKEN      : 93
+======================================================================
+
+a.
+bahwa dalam upaya menciptakan lingkungan perkotaan yang sesuai dengan arah kebijakan Pembangunan Kotamadya Daerah Tingkat II Ujung Pandang sebagaimana yang tertuang dalam Pola Dasar Pembangunan Daerah dan Rencana Induk Kotamadya Daerah Tingkat II Ujung Pandang dan sebagai salah satu upaya untuk mengurangi arus lalu lintas khususnya dalam kota dengan pengadaan suatu lokasi peruntukan pergudangan; b.
+bahwa sehubungan dengan huruf a tersebut di atas, maka dipandang perlu Menetapkan suatu Peraturan Daerah Kotamadya Daerah Tingkat II ujung pandang tentang lokasi Pusat Pergudangan dan ketentuan pengelolaan Terminal Cargo pemerintah Kotamadya daerah Tingkat II Ujung pandang;
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

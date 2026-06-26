@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0026
+NOMOR URUT GLOBAL : 26
+PERDA             : No. 2 Tahun 2006
+ZONA              : PENUTUP
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Pengesahan
+JUMLAH TOKEN      : 37
+======================================================================
+
+Ditetapkan di Makassar pada tanggal 23 Januari 2008 WALIKOTA MAKASSAR, H.
+ILHAM ARIEF SIRAJUDDIN Diundangkan di Makassar pada tanggal 24 Januari 2008 SEKRETARIS DAERAH KOTA MAKASSAR H.
+SUPOMO GUNTUR LEMBARAN DAERAH KOTA MAKASSAR NOMOR 2 TAHUN 2006
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

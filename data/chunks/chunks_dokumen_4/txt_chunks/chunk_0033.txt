@@ -1,0 +1,24 @@
+======================================================================
+CHUNK ID          : chunk_0033
+NOMOR URUT GLOBAL : 33
+PERDA             : No. 28 Tahun 2009
+ZONA              : ISI
+BAB               : BAB XV — KETENTUA N PIDANA
+PASAL             : Pasal 29
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 53
+======================================================================
+
+Pasal 29 (1) Wajib Retribusi yang tidak melaksanakan kewajibannya sehingga merugikan keuangan daerah diancam pidana kurungan paling lama 3 (tiga) bulan atau denda paling banyak Rp.
+50 000 000 (lima puluh juta rupiah).
+(2) Tindak Pidana sebagaimana dimaksud ayat (1), adalah pelanggaran.
+(3) D enda sebagaimana dimaksud pada ayat (1), merupakan penerimaan negara.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

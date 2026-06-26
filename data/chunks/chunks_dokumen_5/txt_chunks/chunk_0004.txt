@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0004
+NOMOR URUT GLOBAL : 4
+PERDA             : No. 5 Tahun 1986
+ZONA              : ISI
+BAB               : BAB II — MAKSUD DAN TUJUAN
+PASAL             : Pasal 2
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 70
+======================================================================
+
+Pasal 2 Maksud dan tujuan turut sertanya Pemerintah Daerah dalam Persero ini adalah sebagai usaha keikut sertaan Pemerintah Daerah untuk menyediakan prasarana guna menunjang persyaratan tercapainya struktur ekonomi yang seimbang di sektor Industri dan untuk menciptakan lapangan kerja yang lebih luas serta sekaligus merupakan salah satu tambahan sumber pendapatan Daerah.
+Untuk mencapai tujuan tersebut ayat (1) Pasal ini Pernyataan Modal Daerah pada Pihak Ketiga dilaksanakan berdasarkan berdasar prinsip-prinsip ekonomi perusahaan.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

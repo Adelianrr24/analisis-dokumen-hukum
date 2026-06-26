@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0011
+NOMOR URUT GLOBAL : 11
+PERDA             : No. 14 Tahun 1992
+ZONA              : ISI
+BAB               : BAB V — KETENTUAN PIDANA
+PASAL             : Pasal 8
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 39
+======================================================================
+
+Pasal 8 a.
+Pelanggaran atas ketentuan dimaksud dalam Pasal 3 dan Pasal 4 Peraturan daerah ini, dapat dikenakan sanksi hukuman kurungan selamalamanya 6 (enam) bulan atau denda setinggitingginya Rp.
+50.000,-(enam puluh rupiah) serta Surat Izin Tempat Usaha (SITU) dicabut.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

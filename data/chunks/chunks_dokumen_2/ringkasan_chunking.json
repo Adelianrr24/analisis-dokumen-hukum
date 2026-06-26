@@ -1,0 +1,20 @@
+{
+  "input_dir": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/hasil preprocessing/02",
+  "metadata": {
+    "jenis": "Peraturan Daerah",
+    "instansi": "LEMBARAN DAERAH",
+    "nomor": "1",
+    "tahun": "1998",
+    "tentang": "KLASIFIKASI DAN DISPENSASI JALAN DAERAH DALAM KOTAMADYA DAERAH TINGKAT II UJUNG PANDANG"
+  },
+  "total_unit": 19,
+  "total_chunk": 20,
+  "rata_token": 99.0,
+  "min_token": 18,
+  "maks_token": 357,
+  "output": {
+    "json": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/hasil preprocessing/02\\chunks_lengkap.json",
+    "csv": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/hasil preprocessing/02\\chunks_ringkas.csv",
+    "txt_dir": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/hasil preprocessing/02\\txt_chunks"
+  }
+}

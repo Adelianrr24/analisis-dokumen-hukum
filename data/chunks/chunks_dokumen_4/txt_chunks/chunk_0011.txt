@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0011
+NOMOR URUT GLOBAL : 11
+PERDA             : No. 10 Tahun 2006
+ZONA              : ISI
+BAB               : BAB VIII — KETENTUAN PENUTUP
+PASAL             : Pasal 9
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 24
+======================================================================
+
+Pasal 9 Pada saat Peraturan Daerah ini berlaku, maka segala ketentuan terdahulu yang bertentangan dengan Peraturan Daerah ini dicabut dan dinyatakan tidak berlaku lagi.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0007
+NOMOR URUT GLOBAL : 7
+PERDA             : No. 2 Tahun 2006
+ZONA              : ISI
+BAB               : BAB III — NAMA, OBYEK, DAN WAJIB RETRIBUSI
+PASAL             : Pasal 4
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 14
+======================================================================
+
+Pasal 4 Obyek Retribusi adalah barang bekas layak pakai yang dimasukkan ke dalam Daerah.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

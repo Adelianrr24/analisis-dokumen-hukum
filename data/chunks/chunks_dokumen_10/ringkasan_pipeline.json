@@ -1,0 +1,20 @@
+{
+  "file_input": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/data/dokumen perda/perda_10.pdf",
+  "metadata": {
+    "jenis": "Peraturan Daerah",
+    "instansi": "PERATURAN DAERAH KOTAMADYA DAERAH TINGKAT II",
+    "nomor": "14",
+    "tahun": "1992",
+    "tentang": "LOKASI PUSAT PERGUDANGAN DAN PENGELOLAAN TERMINAL CARGO KOTAMADYA DAERAH TINGKAT II UJUNG PANDANG BAGIAN HUKUM SEKRETARIAT DAERAH KOTA MAKASSAR TAHUN 1992 LEMBARAN DAERAH KOTA MAKASSAR NOMOR 14 TAHUN 1992 SERI B NOMOR 3 PERATURAN DAERAH KOTAMADYA DAERAH TINGKAT II UJUNG PANDANG NOMOR : 3 TAHUN 1992 TENTANG LOKASI PUSAT PERGUDANGAN DAN PENGELOLAAN TERMINAL CARGO KOTAMADYA DAERAH TINGKAT II UJUNG PANDANG"
+  },
+  "total_unit": 15,
+  "total_chunk": 15,
+  "rata_token": 64.2,
+  "min_token": 14,
+  "maks_token": 315,
+  "output": {
+    "json": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/chunks_lengkap.json",
+    "csv": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/chunks_ringkas.csv",
+    "txt_dir": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/txt_chunks"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "file_input": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/data/dokumen perda/perda_03.pdf",
+  "metadata": {
+    "jenis": "Peraturan Daerah",
+    "instansi": "PERATURAN DAERAH KOTA MAKASSAR",
+    "nomor": "28",
+    "tahun": "2009",
+    "tentang": "RETRIBUSI PELAYANAN PERSAMPAHAN/KEBERSIHAN"
+  },
+  "total_unit": 35,
+  "total_chunk": 36,
+  "rata_token": 102.9,
+  "min_token": 8,
+  "maks_token": 554,
+  "output": {
+    "json": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/chunks_lengkap.json",
+    "csv": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/chunks_ringkas.csv",
+    "txt_dir": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/txt_chunks"
+  }
+}

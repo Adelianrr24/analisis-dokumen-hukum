@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0023
+NOMOR URUT GLOBAL : 23
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB VI — TATA CARA PEMBAYARAN DAN PENAGIHAN
+PASAL             : Pasal 21
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 73
+======================================================================
+
+Pasal 21 (1) Surat Teguran atau Surat Perintah atau surat lain yang sejenis sebagai awal tindakan pelaksanaan penagihan pajak dikeluarkan 7 (tujuh) hari sejak jatuh tempo pembayaran.
+(2) Dalam jangka waktu 7 (tujuh) hari setelah tanggal Surat Teguran atau Surat Peringatan atau surat lain yang sejenis, wajib Pajak melunasi pajak yang terutang.
+(3) Surat Teguran, Surat Peringatan atau surat lain yang sejenis sebagaimana dimaksud pada ayat (1) dalam Pasal ini dikeluarkan oleh pejabat.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0026
+NOMOR URUT GLOBAL : 26
+PERDA             : No. 28 Tahun 2009
+ZONA              : ISI
+BAB               : BAB IX — PENGURANGAN, KERINGANAN DAN PEMBEBASAN RETRIBUSI
+PASAL             : Pasal 22
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 48
+======================================================================
+
+Pasal 22 (1) Walikota berdasarkan permohonan wajib Retribusi dapat memberikan pengurangan, keringanan dan pembebasan Retribusi.
+(2) Pemberian pengurangan, keringanan dan pembebasan Retribusi sebagaimana dimaksud ayat (1) disesuaikan dengan kemampuan wajib Retribusi.
+(3) Tata cara permohonan dan pemberian pengurangan, keringanan dan pembebasan retribusi diatur lebih lanjut dengan Peraturan Walikota.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0006
+NOMOR URUT GLOBAL : 6
+PERDA             : No. 1 Tahun 1998
+ZONA              : ISI
+BAB               : BAB I — KETENTUAN UMUM
+PASAL             : Pasal 3
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 43
+======================================================================
+
+Pasal 3 (1) Klas-klas jalan dimaksud Pasal 2, ditandai rambu-rambu lalu lintas yang dipasang sesuai ketentuan peraturan perundang-undangan yang berlaku; (2) Pemasangan rambu-rambu lalu lintas dimaksud ayat I Pasal ini dilakukan oleh Dinas Lalu Lintas Angkutan Jalan sesuai ketentuan peraturan perundang-undangan yang berlaku.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

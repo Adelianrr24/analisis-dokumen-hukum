@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0007
+NOMOR URUT GLOBAL : 7
+PERDA             : No. 5 Tahun 1986
+ZONA              : ISI
+BAB               : BAB IV — PELAKSANAAN PENYERTAAN MODAL
+PASAL             : Pasal 5
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 38
+======================================================================
+
+Pasal 5 Bagian laba (Deviden) yang menjadi hak Daerah dari hasil usaha penyertaan modal Daerah pada Persero aalawdh merupakan penerimaan Daerah dan dianggarkan dalam Anggran Pendapatan dan Belanja Daerah setiap tahun anggaran.
+B A B V KETENTUAN PENUTUP
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

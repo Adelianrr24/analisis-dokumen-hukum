@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0009
+NOMOR URUT GLOBAL : 9
+PERDA             : No. 14 Tahun 1992
+ZONA              : ISI
+BAB               : BAB III — P E N G E L O L A A N
+PASAL             : Pasal 6
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 36
+======================================================================
+
+Pasal 6 Kepala Daerah Mengatur sirkulasi Lalu Lintas dan Angkutan Jalan didalam Wilayah Kotamadya daerah Tingkat II Ujung Pandang sesuai dengan ketentuan Peraturan Perundang-undangan yang berlaku sehingga semua Truck bertonase tertentu berpangkalan di Pusat Pergudangan Makassar.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

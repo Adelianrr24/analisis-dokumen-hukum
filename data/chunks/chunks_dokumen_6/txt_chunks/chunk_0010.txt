@@ -1,0 +1,47 @@
+======================================================================
+CHUNK ID          : chunk_0010
+NOMOR URUT GLOBAL : 10
+PERDA             : No. 2 Tahun 1964
+ZONA              : PENUTUP
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Pengesahan
+JUMLAH TOKEN      : 324
+======================================================================
+
+bernegara dimasa yang akan dating.
+II.PENJELASAN Pasal DEMI Pasal Pasal 1 : Kota Makassar sebagaimana dimaksud dalam Peraturan Pemerintah Republik Indonesia Nomor 86 Tahun 1999 tentang Perubahan Nama Kota Ujung Pandang Menjadi Kota Makassar Dalam Wilayah Propinsi Sulawesi Selatan adalah yang dahulu bernama Kota Ujung Pandang berdasarakan Perturan Pemerintah Republik Indonesia Nomor 51 Tahun 1971 tentang Perubahan Batas-batas Daerah Kotamadya Makassar dan Kabupaten-kabupaten Gowa, Maros, dan Pangkajene dan Kepulauan Dalam Lingkungan Daerah Propinsi Sulwesi Selatan (Lembaran Negara Republik Indonesia Tahun 1971 Nomor 65, Tambahan Lembaran Negara Republik Indonesia Nomor 2970),wilayahnya diperluas dengan masuknya sebagai daerah dari : A.
+Kabupaten Gowa,yang meliputi Desa-desa: 1.
+Barombong ; 2.
+Karuwisi ; 3.
+Panaikang ; 4.
+Tallo Baru ; 5.
+Antang ; 6.
+Tamangapa ; 7.
+Jongaya ; 8.
+Rappocini ; 9.
+Maccini Sombala ; 10.
+Mangasa.
+B.
+Kabupaten Maros , yang meliputi Desa-desa : 1.
+Bira ; 2.
+Daya ; 3.
+Tamalenrea ; 4.
+Bulurokeng ; 5.
+Sudiang ; C.
+Kabupten Pangkajene dan Kepulauan yang meliputi Desa-desa : 1.
+Barang Caddi ; 2.
+Barang Lompo ; 3.
+Perjuangan/Kodingareng.
+Atas terjadinya Perubahan nama Kota Ujung Pandang menjadi Kota Makassar,luas wilayahnya tidak berubah dan tetapseperti pada saat bernama Kota Ujung Pandang.
+Pasal 2 : Hari jadi Kota Makassar yang diambil dari momentum atau kejadian penting dalam sejarah Kota Makassar masa lalu bernuansa kekinian dan depan ,ringkasan arti dan pemaknaannya sebagai berikut : - Tanggal 9 Nopember 1607 bertepatan dengan harijumat tanggal19 rajab 1016 H merupakan peristiwa sejarah Makassar yang mempunyai makna dan nilai tinggi dimana Raja Tallo yang merangkap Mangkubumi Kerajaan Gowa I Malingkaang Dg.Manyonri (Sultan Abdullah Awalul Islam) Mendeklarasikan sikap orang Makassar yang menjunjung tinggi pluralisme sebagai wahana menuju masyarakat madani/civil Society dan sangat menghargai perdagangan bebas sebagaimana berkembang diera globalisasi sekarang ini oleh karena sesungguhnya agama Islam dinyatakan sebagai panutan resmi kerajaan,namun golongan dan agama lain didalam wilayah kerajaan punya hak yang sama dan mempunyai kebebasan dalam berniaga dan bermasyarakat.
+Pasal 3 s/d 5 : cukup jelas.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,24 @@
+======================================================================
+CHUNK ID          : chunk_0048
+NOMOR URUT GLOBAL : 48
+PERDA             : No. 13 Tahun 2002
+ZONA              : PENUTUP
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Pengesahan
+JUMLAH TOKEN      : 53
+======================================================================
+
+Ditetapkan di Makassar Pada tanggal 3 Desember 2002 WALIKOTA MAKASSAR, H.
+B.
+AMIRUDDIN MAULA Diundangkan di Makassar Pada tanggal 12 Desember 2002 SEKRETARIS DAERAH KOTA MAKASSAR, Drs.
+SUPOMO GUNTUR Pangkat : Pembina Utama Muda NIP : 010 103 877 LEMBARAN DAERAH KOTA MAKASSAR Nomor : 59 Tahun 2002 Seri B Nomor : 3
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

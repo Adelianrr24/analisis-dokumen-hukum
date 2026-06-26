@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0014
+NOMOR URUT GLOBAL : 14
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB V — Pemberian Bantuan Hukum Secara Litigasi dan Nonlitigasi
+PASAL             : Pasal 10
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 16
+======================================================================
+
+Pasal 10 Pemberian Bantuan Hukum secara Nonlitigasi dilakukan dengan cara : a.
+konsultasi hukum; b.
+mediasi.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0039
+NOMOR URUT GLOBAL : 39
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB XIII — KETENTUAN LARANGAN DAN PENGAWASAN
+PASAL             : Pasal 36
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 39
+======================================================================
+
+Pasal 36 (1) Dalam Daerah dilarang menjalankan usaha perparkiran swasta tanpa izin Walikota.
+(2) Tatacara penerbitan izin usaha perparkiran sebagaimana dimaksud pada ayat (1) dalam Pasal ini, ditetapkan dengan Keputusan Walikota dengan berpedoman pada ketentuan peraturan perundang-undangan yang berlaku.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

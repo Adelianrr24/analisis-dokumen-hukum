@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0017
+NOMOR URUT GLOBAL : 17
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB V — MASA DAN KEWAJIBAN PAJAK
+PASAL             : Pasal 15
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 8
+======================================================================
+
+Pasal 15 (1) Berdasarkan SPTPD sebagaimana dimaksud dalam
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

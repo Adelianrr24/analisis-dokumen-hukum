@@ -1,0 +1,24 @@
+======================================================================
+CHUNK ID          : chunk_0005
+NOMOR URUT GLOBAL : 5
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB II — OBYEK, SUBYEK dan WAJIB PAJAK
+PASAL             : Pasal 3
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 62
+======================================================================
+
+Pasal 3 Tidak termasuk obyek pajak sebagaimana dimaksud Pasal 2 ayat (2) adalah : a.
+Penyelenggaraan tempat parkir yang disediakan oleh pemerintah pusat dan daerah; b.
+Penyelenggaraan parkir oleh Kedutaan, Konsulat, Perwakilan Negara Asing, dan Perwakilan Lembagalembaga Internasional dengan azas timbal balik; c.
+Penyelenggaraan tempat parkir lainnya yang ditetapkan dengan Keputusan Walikota setelah mendapat pertimbangan Pimpinan Dewan Perwakilan Rakyat Daerah Kota Makassar.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0029
+NOMOR URUT GLOBAL : 29
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB VII — KADALUARSA
+PASAL             : Pasal 27
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 67
+======================================================================
+
+Pasal 27 (1) Hak untuk melakukan penagihan pajak, kadaluarsa setelah melampaui jangka waktu 5 (lima) tahun terhitung sejak saat terutangnya pajak, kecuali apabila wajib pajak melakukan tindak pidana dibidang perpajakan daerah; (2) Kadaluarsa penagihan pajak sebagaimana dimaksud pada ayat (1) dalam Pasal ini tertangguh apabila : a.
+Diterbitkan Surat Teguran dan Surat Paksa, atau; b.
+Ada pengakuan utang pajak dari Wajib Pajak baik langsung maupun tidak langsung.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

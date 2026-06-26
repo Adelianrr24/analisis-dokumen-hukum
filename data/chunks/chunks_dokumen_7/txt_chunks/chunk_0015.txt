@@ -1,0 +1,26 @@
+======================================================================
+CHUNK ID          : chunk_0015
+NOMOR URUT GLOBAL : 15
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB IX — SYARAT-SYARAT PENCALONAN DAN PENGANGKATAN PENGURUS
+PASAL             : Pasal 12
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 65
+======================================================================
+
+Pasal 12 Untuk dicalonkan dan diangkat sebagai pengurus LPM, RW dan RT harus memenuhi syarat sebagai berikut : a.
+Berusia sekurang-kurangnya b.
+Mempunyai kemauan, kemampuan dan kepedulian dalam upaya pemberdayaan masyarakat ; c.
+Tidak pernah dijatuhi hukuman penjara karena melakukan tindak pidana kejahatan; d.
+Berdomisili di wilayah kerja LPM, atau RW, atau RT; e.
+Bersedia dicalonkan dan diangkat sebagai pengurus LPM, atau RW, atau RT.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

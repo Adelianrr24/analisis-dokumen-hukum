@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0008
+NOMOR URUT GLOBAL : 8
+PERDA             : No. 5 Tahun 1986
+ZONA              : ISI
+BAB               : BAB IV — PELAKSANAAN PENYERTAAN MODAL
+PASAL             : Pasal 6
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 20
+======================================================================
+
+Pasal 6 (1) Hal-hal yang belum diatur dalam Peraturan Daerah ini akan ditetapkan kemudian dengan Keputusan Walikotamadya sepanjang mengenai pelaksanaannya.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0021
+NOMOR URUT GLOBAL : 21
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB VI — ANGGARAN BANTUAN HUKUM
+PASAL             : Pasal 17
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 55
+======================================================================
+
+Pasal 17 (1) Penyaluran anggaran Penyelenggaraan Bantuan Hukum Nonlitigasi dilakukan setelah Pemberi Bantuan Hukum menyelesaikan paling sedikit 1 (satu) kegiatan dalam paket kegiatan Nonlitigasi dan menyampaikan laporan yang disertai dengan bukti pendukung.
+(2) Penyaluran anggaran Penyelenggaraan Bantuan Hukum sebagaimana dimaksud pada ayat (1) dihitung berdasarkan tarif per kegiatan sesuai standar biaya pelaksanaan Bantuan Hukum Nonlitigasi.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

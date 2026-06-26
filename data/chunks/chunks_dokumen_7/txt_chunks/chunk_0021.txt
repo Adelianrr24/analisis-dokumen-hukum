@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0021
+NOMOR URUT GLOBAL : 21
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB XIII — TATA CARA PEMILIHAN PENGURUS
+PASAL             : Pasal 18
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 28
+======================================================================
+
+Pasal 18 (1) Tata cara pemilihan pengurus LPM, RW, RT ditetapkan dengan Keputusan Walikota: (2) Pelaksanaan pemilihan sebagaimana dimaksud ayat (1) Pasal ini bersifat terbuka dan atau tutup.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

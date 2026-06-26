@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0026
+NOMOR URUT GLOBAL : 26
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB XVI — KETENTUAN PENUTUP
+PASAL             : Pasal 23
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 19
+======================================================================
+
+Pasal 23 Hal-hal yang belum cukup di atur dalam Peraturan Daerah ini sepanjang menyangkut pelaksanaannya ditetapkan dengan Keputusan Walikota.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

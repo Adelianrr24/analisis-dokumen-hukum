@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0024
+NOMOR URUT GLOBAL : 24
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB VI — TATA CARA PEMBAYARAN DAN PENAGIHAN
+PASAL             : Pasal 22
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 61
+======================================================================
+
+Pasal 22 (1) Apabila jumlah pajak yang masih harus dibayar tidak dilunasi dalam jangka waktu sebagaimana ditentukan dalam Surat Teguran atau Surat Peringatan atau surat lain yang sejenis, jumlah pajak yang harus dibayar ditagih dengan surat paksa.
+(2) Pejabat menerbitkan Surat Paksa segera lewat 21 (dua puluh satu) hari sejak tanggal Surat Teguran atau Surat Peringatan atau surat lain yang sejenis.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

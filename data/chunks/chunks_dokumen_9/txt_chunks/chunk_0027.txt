@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0027
+NOMOR URUT GLOBAL : 27
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB VII — PENGAWASAN
+PASAL             : Pasal 23
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 35
+======================================================================
+
+Pasal 23 (1) Walikota atau pejabat yang ditunjuk melakukan pengawasan pemberian Bantuan Hukum dan penyaluran dana Bantuan Hukum.
+(2) Pengawasan sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Bagian Hukum dan HAM Sekretariat Daerah Kota Makassar.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

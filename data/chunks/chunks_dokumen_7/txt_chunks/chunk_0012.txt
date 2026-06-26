@@ -1,0 +1,28 @@
+======================================================================
+CHUNK ID          : chunk_0012
+NOMOR URUT GLOBAL : 12
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB VII — SUSUNAN ORGANISASI
+PASAL             : Pasal 9
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 43
+======================================================================
+
+Pasal 9 (1) Susunan organisasi pengurus LPM, RW, dan RT sekurang-kurangnya terdiri dari : a.
+Ketua; b.
+Wakil Ketua; c.
+Sekretaris; d.
+Wakil Sekretaris; e.
+Bendahara; f.
+Wakil Bendahara.
+(2) Pengurus dimaksud ayat (1) pqsal ini dilengkapi seksi dan atau urusan sesuai kebutuhan.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

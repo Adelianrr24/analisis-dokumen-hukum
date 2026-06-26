@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0044
+NOMOR URUT GLOBAL : 44
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB XV — KETENTUAN PIDANA
+PASAL             : Pasal 41
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 26
+======================================================================
+
+Pasal 41 Tindak pidana sebagaimana dimaksud dalam Pasal 40 tidak dituntut setelah melampaui jangka waktu 10 (sepuluh) tahun sejak saat terutangnya pajak atau berakhirnya masa pajak.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

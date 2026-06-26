@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0015
+NOMOR URUT GLOBAL : 15
+PERDA             : No. 1 Tahun 1998
+ZONA              : ISI
+BAB               : BAB VI — PENGECUALIAN
+PASAL             : Pasal 12
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 28
+======================================================================
+
+Pasal 12 Dikecualikan dari kewajiban membayar retribusi Dispensasi Jalan sebagaimana dimaksud dalam Peraturan Daerah ini, adalah kendaraan bermotor dinas dan kendaraan bermotor lainnya yang ditentukan oleh Kepala Daerah.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

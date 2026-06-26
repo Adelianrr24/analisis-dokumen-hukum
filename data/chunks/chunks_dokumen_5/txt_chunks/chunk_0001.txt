@@ -1,0 +1,39 @@
+======================================================================
+CHUNK ID          : chunk_0001
+NOMOR URUT GLOBAL : 1
+PERDA             : No. 5 Tahun 1986
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Mengingat
+JUMLAH TOKEN      : 361
+======================================================================
+
+1.
+Undang-undang Nomor 5 Tahun 1974 tentang Pokok-pokok Pemerintahan di Daerah (Lembaran Negara Tahun 1974 Nomor 38,, Tambahan Lembaran Negara Nomor 3037); 2.
+Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah daerah Tingkat II di Sulawesi (Lembaran Negara Tahun 1959 Nomor 74, Tambahan Lembaran Negara No 1822) Jo.
+Peraturan Pemerintah Nomor 51 Tahun 1971 tentang Perubahan Batas-batas Daerah Kotamadya Makassar dan Kabupaten-kabupaten Gowa, Maros dan Pangkajene dan Kepulauan dalam Lingkungan Daerah Propinsi Sulawesi Selatan (Lembaran Negara tahun 1971 Nomor 65, Tambahan LembatanNegara Nomor 2970); 3.
+Undang-undang Nomor 9 Tahun 1969 tentang Penetapan Peraturan Pemerintah Pengganti Undang-undang No.
+1 Tahun 1969 (Lembaran Negara Tahun 1969 No.16, Tambahan Lembaran Negara Nomor 2890) tentang Bentuk-bentuk Usaha Negara menjadi Undang-undang ( Lembaran Negara Tahun 1969 No.
+40, Tambahan Lembaran Negara No.2904) ; 4.
+Kitab Undang-undang Hukum Dagang (Staatsblad Tahun 1847 No.23) sebagaimana telah beberapa kali diubah terakhir dengan Undang-undang No.4 Tahun 1971 dan Penambahan atas ketentuan Pasal 54 Kitab Undangundang Hukum Dagang (Staatsblad Tahun 1847 No 23), (Tambahan Lembaran Negara No.1971 No 20,Tambahan Lembaran Negara No.2959); 5.
+Peraturan Pemerintah No.12 Tahun 1969 tentang Perusahaan Perseroan (PERSERO) (Lembaran Negara Tahun 1969 No 21, Tambahan Lembaran Negara No 2894), sebagaimana telah diubah dengan Peraturan Pemerintah No 24 Tahun 1972 (Lembaran Negara Tahun 1972 No.
+32, Tambahan Lembaran Negara No.2987); 6.
+Peraturan Pemerintah No.5 Tahun 1975 tentang Pengurusan, Pertanggungjawaban dan Pengawasan Keuangan Daerah Lembaran Negara Tahun 1975 No.5 ); 7.
+Peraturan Pemerintah No.6 Tahun 1975 tentang cara Penyusunan anggaran Pendapatan dan Belanja Daerah, Pelaksanaan tata Usaha Keuangan Daerah dan Penyusunan Perhitungan Anggaran Pendapatan dan Belanja Daerah (Lembaran Negara Tahun 1975 No.6); 8.
+Peraturan Pemerintah No.3 Tahun 1983 tentang Tata cara Pembina dan Pengawasan Perusahaan Jawatan (Perjan), Perusahaan Umum (Perum) dan Perusahaan PerseroAN (Persero); 9.
+Peraturan Pemerintah No.
+4 Tahun 1986 tentang Penyertaan Modal Negara R.I.
+untuk Pendiriaan Perusahaan Perseroan (PERSERO) dalam bidang usha Kawasan Industri Uj;ung Pandang (Lembaran Negara Tahun 1985 No 4); 10.
+Peraturan Menteri Dalam Negeri Nomor 1 Tahun 1974 Tentang Benruk Peraturan Daerah; 11.
+Peraturan Menteri Dalam Negeri No 4 Tahun 1979 tentang Pelaksanaan Pengelolaan Barang Pemerintah Daerah; 12.
+Keputusan Menteri Dalam Negeri No 3 Tahun 1986 tentang Penyertaan Modal Daerah pada Pihak Ketiga .
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

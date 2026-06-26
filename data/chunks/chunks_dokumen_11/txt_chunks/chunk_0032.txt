@@ -1,0 +1,35 @@
+======================================================================
+CHUNK ID          : chunk_0032
+NOMOR URUT GLOBAL : 32
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB X — TATACARA PEMERIKSAAN
+PASAL             : Pasal 30
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 290
+======================================================================
+
+Pasal 30 (1) Pemeriksaan Lapangan , dilakukan dengan cara : 1.a.
+Memeriksa tanda pelunasan pajak dan ketetapan lainnya sebagai bukti pelunasan kewajiban pembayaran pajak; 1.b.
+Memeriksa buku-buku, catata dan dokumen pendukung lainnya termasuk keluaran dari media komputer dan perangkat elektronik pengolah data lainnya; 1.c.
+Meminjam buku-buku, catatan dan dokumen pengdukung lainnya termasuk keluaran dari komputer dan perangkat elektronik pengolah data lainnya, dengan memberikan taanda terima; 1.d.
+Meminta keterangan lisan dan atau tertulis dari Wajib Pajak yang diperiksa; 1.e.
+Mamasuki tempat atau ruangan yang diduga merupakan tempat menyimpan dokumen, uang, barang yang dapat member petunjuk tentang keadaan usaha Wajib Pajak, dan tempat-tempat lain yang dianggap penting serta melakukan pemeriksaan tempat-tempat tersebut; 1.f.
+Melakukan penyegelan tempat atau ruangan tersebut pada huruf e apabila Wajib Pajak atau wakil atau kuasanya tidak memberikan kesempatan untuk memasuki tempat atau ruangan dimaksud atau tidak ada tempat pada saat pemeriksaan; 1.g.
+Meminta keterangan dan atau bukti yang diperlukan dari pihak ketiga yang mempunyai hubungan dengan Wajib Pajak yang diperiksa.
+(2) Pemeriksaan Kantor, dilakukan dengan cara : 2.a.
+Memberitahukan agar Wajib Pajak membawa tanda pelunasan pajak, buku-buku, catatan dan dokumen pendukung lainnya termasuk keluaran dari media komputer dan perangkat elektronik pengolah data lainnya; 2.b.
+Meminjam buku-buku, catatan dan dkumen pendukung lainnya termasuk keluaran dari media komputer dan perangkat elektronik pengolah data lainnya dengan memberikan tanda terima; 2.c.
+Memeriksa buku-buku, catatan dan dokumen pendukung lainnya termasuk keluaran dari media komputer dan perangkat elektronik pengolah data lainnya; 2.d.
+Meminta keterangan lisan dan atau tertulis dari Wajib Pajak yang diperiksa; 2.e.
+Meminta keterangan dan atau bukti yang diperlukan dari pihak ketiga yang mempunyai hubungan dengan Wajib Pajak yang diperiksa.
+(3) Ketentuan teknis sebagaimana dimaksud ayat (1) dan (2) Pasal ini, ditetapkan oleh Kepala Daerah berpedoman sesuai ketentuan peraturan perundang-undangan yang berlaku.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

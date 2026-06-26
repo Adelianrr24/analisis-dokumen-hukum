@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0020
+NOMOR URUT GLOBAL : 20
+PERDA             : No. 2 Tahun 2006
+ZONA              : ISI
+BAB               : BAB XII — K A D A L U A R S A
+PASAL             : Pasal 16
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 54
+======================================================================
+
+Pasal 16 (1) Hak untuk melakukan penagihan retribusi, kadaluarsa setelah melampaui jangka waktu 3 (tiga) tahun terhitung apabila wajib retribusi melakukan tindak pidana dibidang retribusi; (2) Kadaluarsa sebagaimana dimaksud ayat (1) Pasal ini tertangguh apabila : a.
+Diterbitkan surat teguran, atau b.
+Ada pengakuan utang retribusi dari wajib retribusi, baik langsung atau tidak langsung.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

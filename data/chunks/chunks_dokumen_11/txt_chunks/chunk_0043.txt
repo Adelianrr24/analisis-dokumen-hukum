@@ -1,0 +1,24 @@
+======================================================================
+CHUNK ID          : chunk_0043
+NOMOR URUT GLOBAL : 43
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB XV — KETENTUAN PIDANA
+PASAL             : Pasal 40
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 131
+======================================================================
+
+Pasal 40 (1) Pelanggaran atas ketentuan Pasal 4 ayat (2), Pasal 14 ayat (1) dan (2), Pasal 36, Pasal 39, dan atau Wajib Pajak dengan sengaja atau yang karena kealpaannya menyampaikan SPTPDA atau mengisi dengan tidak benar atau tidak lengkap atau melampirkan keterangan yang tidak benar sehingga merugikan keuangan Daerah, diancam denda paling banyak Rp.
+5.000.000,- (lima juta rupiah) atau Pidana Kurungan paling lama 3 (tiga) bulan.
+(2) Wajib pajak yang dengan sengaja tidak menyampaikan SPTPD atau mengisi dengan tidak benar atau tidak lengkap atau melampirkan keterangan yang tidak benar sehingga merugikan keuangan Daerah, diancam denda paling banyak 4 (empat) kali jumlah pajak yang terutang, atau pidana dengan penjara paling lama 2 (dua) tahun.
+(3) Denda sebagaimana dimaksud pada pada ayat (1) dan (2) dalam Pasal ini, disetor pada Kas Daerah.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

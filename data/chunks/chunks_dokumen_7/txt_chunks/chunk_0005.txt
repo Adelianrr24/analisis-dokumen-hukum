@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0005
+NOMOR URUT GLOBAL : 5
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB II — PEMBENTUKAN LEMBAGA PEMBERDAYAAN MASYARAKAT
+PASAL             : Pasal 2
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 28
+======================================================================
+
+Pasal 2 (1) Disetiap Kelurahan dibentuk LPM.
+(2) LPM sebagaimana dimaksud dalam ayat 1 Pasal ini menggunakan nama LPM dengan penambahan/penyesuaian sesuai kebutuhan dan kondisi social budaya setempat.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

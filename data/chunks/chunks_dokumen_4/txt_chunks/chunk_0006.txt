@@ -1,0 +1,27 @@
+======================================================================
+CHUNK ID          : chunk_0006
+NOMOR URUT GLOBAL : 6
+PERDA             : No. 10 Tahun 2006
+ZONA              : ISI
+BAB               : BAB IV — PENGAJUAN BANTUAN KEUANGAN
+PASAL             : Pasal 4
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 161
+======================================================================
+
+Pasal 4 (1) Pengajuan bantuan kepada Walikota disampaikan secara tertulis oleh DPD Partai Politik yang ditandatangani Ketua dan Sekretaris dengan menggunakan kepala surat dan cap stempel Partai Politik dengan melampirkan : a.
+Surat Keputusan DPD Partai Politik yang Menetapkan Susunan Kepengurusan DPD Partai Politik yang dilegalisir oleh Ketua Umum dan Sekretaris Jendral DPP Partai Politik atau sebutan lainnya; b.
+Foto copy Surat Keterangan Nomor Wajib Pajak yang dilegalisir Pejabat berwenang; c.
+Surat Keterangan autentikasi hasil penetapan perolehan kursi Partai Politik di DPRD yang dilegalisir oleh Ketua atau Sekretaris Komisi Pemilihan Umum; d.
+Surat Pernyataan Partai Politik yang menyatakan bersedia dituntut sesuai Peraturan Perundang-undangan yang berlaku apabila memberikan keterangan yang tidak benar yang ditanda tangani oleh Ketua atau Sekretaris DPD diatas kertas bermaterai dengan menggunakan kepala Surat Partai Politik; e.
+Lampiran tersebut pada huruf a,b,c dan d dibuat dalam rangkap 2 (dua).
+(2) Surat pengajuan sebagaimana dimaksud ayat (1) tembusannya disampaikan kepada Ketua Komisi Oemilihan Umum Daerah dan Kepala Kantor Kesatuan Bangsa.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

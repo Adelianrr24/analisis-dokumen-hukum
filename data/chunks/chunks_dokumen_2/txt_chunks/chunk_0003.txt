@@ -1,0 +1,26 @@
+======================================================================
+CHUNK ID          : chunk_0003
+NOMOR URUT GLOBAL : 3
+PERDA             : No. 1 Tahun 1998
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Mengingat
+JUMLAH TOKEN      : 200
+======================================================================
+
+Peraturan Pemerintah Nomor 22 Tahun 1990 tentang Penyerahan Sebagian Urusan Pemerintah dalam Bidang Lalu Lintas dan Angkutan Jalan kepada Daerah Tingkat I dan Daerah Tingkat II (Lembaran Negara Republik Indonesia Tahun 1990 Nomor 26, Tambahan Lembaran Negara Republik Indonesia Nomor 3410); 11.
+Peraturan Pemerintah Nomor 45 Tahun 1992 tentang Penyelenggaraan Otonomi Daerah dengan Titik Berat pada Daerah Tingkat II (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 26, Tambahan Lembaran Negara Republik Indonesia Nomor 3410); 12.
+Peraturan Pemerintah Nomor 43 Tahun 1993 tentang Prasarana dan Lalu Lintas Jalan (Lembaran Negara Republik Indonesia Tahun 1993 Nomor 63, Tambahan Lembaran Negara Republik Indonesia Nomor 3487); 13.
+Keputusan Menteri Dalam Negeri Nomor 84 Tahun 1993 tentang Bentuk Peraturan Daerah dan Peraturan Daerah Perubahan; 14.
+Peraturan Daerah Kotamadya Daerah Tingkat II Ujung Pandang Nomor 2 Tahun 1988 tentang Penyidik Pegawai Negeri Sipil di Lingkungan Pemerintah Kotamadya Daerah Tingkat II Ujung Pandang Lembaran Daerah Kotamadya Daerah Tingkat II Ujung Pandang (Lembaran Daerah Tingkat II Ujung Pandang Nomor 11 Tahun 1988, Seri D Nomor 9); 15.
+Peraturan Daerah Kotamadya Daerah Tingkat II Ujung Pandang Nomor 8 Tahun 1988 tentang Uang Leges (Lembaran Daerah Kotamadya Daerah Tingkat II Ujung Pandang Nomor 1 Tahun 1989 Seri B Nomoe 1).
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0030
+NOMOR URUT GLOBAL : 30
+PERDA             : No. 28 Tahun 2009
+ZONA              : ISI
+BAB               : BAB XII — PENINJAUAN TARIF RETRIBUSI
+PASAL             : Pasal 26
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 44
+======================================================================
+
+Pasal 26 (1) Tarif retribusi dapat ditinjau kembali paling lama 3 (tiga) tahun sekali.
+(2) Peninjauan tarif Retribusi sebagaimana dimaksud pada ayat (1), dilakukan dengan memperhatikan indeks harga dan perkembangan perekonomian.
+(3) Penetapan tarif Retribusi sebagaimana dimaksud pada ayat (2), ditetapkan dengan Peraturan Walikota.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

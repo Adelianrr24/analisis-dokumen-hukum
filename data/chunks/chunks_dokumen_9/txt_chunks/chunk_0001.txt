@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0001
+NOMOR URUT GLOBAL : 1
+PERDA             : No. 7 Tahun 2015
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Menimbang
+JUMLAH TOKEN      : 22
+======================================================================
+
+a.
+bahwa untuk melaksanakan ketentuan Pasal 19 ayat (2) UndangUndang Nomor 16 Tahun 2011, perlu membentuk Peraturan Daerah tentang Penyelenggaraan Bantuan Hukum.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

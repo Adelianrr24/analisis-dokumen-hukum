@@ -1,0 +1,24 @@
+======================================================================
+CHUNK ID          : chunk_0016
+NOMOR URUT GLOBAL : 16
+PERDA             : No. 2 Tahun 2006
+ZONA              : ISI
+BAB               : BAB IX — PENETAPAN RETRIBUSI
+PASAL             : Pasal 12
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 75
+======================================================================
+
+Pasal 12 (1).
+SKRD sebagaimana dimaksud Pasal 11 ditetapkan retribusi terutang dengan menerbitkan SKRD atau dokumen lain yang dipersamakan; (2).
+Apabila berdasarkan hasil pemeriksaan ditemukan data baru dan atau data yang semula belum terungkap yang menyebabkan penambahan jumlah retribusi yang terutang, maka dikeluarkan SKRDKBT; (3).
+Bentuk, isi dan Tatacara Penerbitan SKRD atau dokumen lain yang dipersamakan sebagaimana dimaksud pada ayat (1) Pasal ini dan SKRDKBT sebagaimana dimaksud ayat (2) Pasal ini ditetapkan dengan Peraturan Walikota.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0025
+NOMOR URUT GLOBAL : 25
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB VI — ANGGARAN BANTUAN HUKUM
+PASAL             : Pasal 21
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 26
+======================================================================
+
+Pasal 21 Pemberi Bantuan Hukum mengelola secara tersendiri dan terpisah administrasi keuangan pelaksanaan Bantuan Hukum dari administraasi keuangan organisasi Pemberi Bantuan Hukum atau administrasi keuangan lainnya.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

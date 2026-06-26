@@ -1,0 +1,42 @@
+======================================================================
+CHUNK ID          : chunk_0002
+NOMOR URUT GLOBAL : 2
+PERDA             : No. 14 Tahun 1992
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Mengingat
+JUMLAH TOKEN      : 315
+======================================================================
+
+1.
+Undang-Undang Nomor 5 tahun 1974 tentang Pokok-pokok Pemerintahan di Daerah (Lembaran Negara Tahun 1974 No.38, Tambahan Lembaran Negara No.
+3037); 2.
+Undang-undang No.29 Tahun 1959 tentang Pembentukan Daerahdaerah Tingkat II Di Sulawesi (Lembaran Negara Tahun 1959 No.
+74, Tambahan Lembaran Negara No.
+1822) jo.
+Peraturan Pemerintah No.
+51 tahun 1971 tentang Perubahan Batas-batas Daerah Kotamadya Makassar dan Kabupaten-Kabupaten Gowa, Maros, Pangkajene, dan Kepulauan dalam Lingkungan daerah Propinsi Sulawesi Selatan (Lembaran Negara Tahun 1971 No.65, Tambahan Lembaran Negara No.2970); 3.
+Undang-undang No.3 Tahun 1965 tentang Lalu Lintas dan Angkutan jalan raya (Lembaran Negara Tahun 1965 No.25, Tambahan Lembaran Negara No.
+2742); 4.
+Undang-undang No.
+11 tahun 1965 tentang Penetapan Peraturan Pemerintah Pengganti Undangundang no.
+5 tahun 1962 tentang Perubahan Undang-undang No 2 Prp.Tahun 1960 tentang Pergudangan (Lembaran Negara Tahun 1962 No.31) menjadi Undang-undang; 5.
+Peraturan Pemerintah No.
+22 tahun 1990 tentang Penyerahan sebagaian Urusan Pemerintahan dalam bidang Lalu Lintas dan Angkutan Jalan Kepada Daerah Tingkat I dan Daerah Tingkat II (Lembara Negara Tahun 1990 No.
+26, tambahan Lembaran Negara No.
+3410); 6.
+Peraturan Menteri Dalam Negeri No 14 tahun 1974 tentang Bentuk Peraturan daerah; 7.
+Peraturan Menteri Dalam Negeri No 2 Tahun 1987 tentang pedoman Penyususnan Rencana Kota; 8.
+Peraturan Daerah Kotamadya Daerah Tingkat II Ujung Pandang No.02 tahun 1987 tentang Rencana Induk Kotamadya Daerah Tingkat II Ujung Pandang (Lembaran daerah otamadya daerah Tingkat II Ujung Pandang (Lembaran daerah Kotamadya daerah Taingkat II Ujung Pandang No.8 Tahun 1988 Seri D No.6); 9.
+Peraturan daerah Kotamadya Daerah Tingkat II Ujung Pandang Nomor 3 tahun 1988 tentang Penyertaan Modal daerah pada Pihak ketiga (Lembaran Daerah Kotamadya daerah tingkat II Ujung Pandang No.
+10 tahun 1988 seri D nomor 8); 10 Peraturan daerah kotamadya daerah Tingkat II Ujung pandang Nomor 2 tahun 1989 tentang Pola Dasar Pembangunan daerah Kotamadya daerah Tingkat II Ujung Pandang tahun 1989/1990- 1993/1994 (Lemabaran daerah Kotamadya nomor 6 tahun 1989 Seri D Nomor 3);
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0004
+NOMOR URUT GLOBAL : 4
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB II — OBYEK, SUBYEK dan WAJIB PAJAK
+PASAL             : Pasal 2
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 67
+======================================================================
+
+Pasal 2 (1) Obyek pajak adalah penyelenggara usaha tempat parkir diluar badan jalan, baik yang disediakan berkaitan dengan pokok maupun yang disediakan sebagai suatu usaha, termasuk penyediaan tempat penitipan kendaraan bermotor baik yang memungut bayaran secara langsung maupun tidak langsung.
+(2) Subyek Pajak adalah orang pribadi dan atau badan yang menyelenggarakan usaha perparkiran swasta.
+(3) Wajib Pajak parker adalah orang pribadi atau badan yang menyelenggarakan Tempat Parkir.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

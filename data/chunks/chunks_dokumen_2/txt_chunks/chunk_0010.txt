@@ -1,0 +1,31 @@
+======================================================================
+CHUNK ID          : chunk_0010
+NOMOR URUT GLOBAL : 10
+PERDA             : No. 1 Tahun 1998
+ZONA              : ISI
+BAB               : BAB IV — R E T R I B U S I
+PASAL             : Pasal 7
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 122
+======================================================================
+
+Pasal 7 (1) Atas pemberian Dispensasi Jalan sebagaimana dimaksud pasl 4 Peraturan Daerah ini, dipungut pembayaran setiap kali menggunakan jalan Daerah dengan sebutan Retribusi Dispensasi Jalan ; (2) Pemungutan retribusi sebagaimana maksud ayat (1) Pasal ini ditetapkan sebagai berikut : a.
+Biaya formulir dan leges yang disediakan, dikenakan pungutan : - Biaya formulir Rp.
+1000 - Uang Leges..
+Rp.
+1000 b.
+Bagi kendaraan bermotor yang mempunyai muatan sumbu Terberat (MST) dan atau dimensi melampaui kemampuan jalan Daerah dikenakan biaya sebagai berikut : - Angkutan orang Rp.
+1000/ton/kelebihan muatan ; - Angkutan barang roda karet Rp.
+1000/ton/kelebihan muatan.
+- Angkutan barang roda besi Rp.
+2000/ton/kelebihan muatan.
+(3) Hasil pungutan Retribusi sebagaimana dimaksud ayat (2) Pasal ini seluruhnya disetor ke Kas Daerah secara bruto.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

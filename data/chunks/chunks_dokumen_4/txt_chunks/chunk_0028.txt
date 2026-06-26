@@ -1,0 +1,27 @@
+======================================================================
+CHUNK ID          : chunk_0028
+NOMOR URUT GLOBAL : 28
+PERDA             : No. 28 Tahun 2009
+ZONA              : ISI
+BAB               : BAB XI — PENGHAPUSAN PIUTANG RETRIBUSI YANG KEDALUWARSA
+PASAL             : Pasal 24
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 139
+======================================================================
+
+Pasal 24 (1) Hak untuk melakukan penagihan Retribusi menjadi kedaluwarsa setelah melampaui waktu 3 (tiga) tahun terhitung sejak saat terutangnya Retribusi, kecuali jika wajib Retribusi melakukan tindak pidana dibidang Retribusi.
+(2) Kedaluwarsa penagihan Retribusi sebagaimana dimaksud pada ayat (1) tertangguh apabila : a.
+diterbitkan Surat Teguran; atau b.
+ada pengakuan utang Retribusi dari Wajib Retribusi, baik langsung maupun tidak langsung.
+(3) Dalam hal diterbitkan Surat Teguran sebagaimana dimaksud pada ayat (2) huruf a, kedaluwarsa penagihan dihitung sejak tanggal diterimanya Surat Teguran tersebut.
+(4) Pengakuan utang Retribusi secara langsung sebagaimana dimaksud pada ayat (2) huruf b, adalah wajib Retribusi dengan kesadarannya menyatakan masih mempunyai utang Retribusi dan belum melunasinya kepada Pemerintah Kota.
+(5) Pengakuan utang Retribusi secara tidak langsung sebagaimana dimaksud pada ayat (2) huruf b, dapat diketahui dari pengajuan permohonan angsuran atau pembayaran dan permohonan keberatan oleh Wajib Retribusi.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,35 @@
+======================================================================
+CHUNK ID          : chunk_0032
+NOMOR URUT GLOBAL : 32
+PERDA             : No. 28 Tahun 2009
+ZONA              : ISI
+BAB               : BAB XIV — KETENTUAN PENYIDIKAN
+PASAL             : Pasal 28
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 291
+======================================================================
+
+Pasal 28 (1) Pejabat Pegawai Negeri Sipil tertentu di lingkungan Pemerintah Kota diberi kewenangan untuk melaksanakan penyidikan terhadap pelanggaran tindak pidana di bidang Retribusi Daerah, sebagaimana dimaksud dalam UndangUndang Hukum Acara Pidana yang berlaku.
+(2) Penyidik sebagaimana dimaksud pada ayat (1) adalah pejabat pegawai negeri sipil tertentu di lingkungan Pemerintah Kota yang diangkat oleh pejabat yang berwenang sesuai dengan ketentuan peraturan perundang-undangan.
+(3) Wewenang penyidik sebagaimana dimaksud ayat (1) adalah : a.
+menerima, mencari, mengumpulkan dan meneliti keterangan atau laporan berkenaan dengan tindak pidana dibidang Retribusi daerah agar keterangan atau laporan tersebut menjadi lengkap dan jelas; b.
+meneliti, mencari, dan mengumpulkan, keterangan mengenai orang pribadi atau badan tentang kebenaran perbuatan yang dilakukan sehubungan dengan tindak pidana Retribusi Daerah; c.
+meminta keterangan dan bahan bukti dari orang pribadi atau badan sehubungan dengan tindak pidana dibidang Retribusi Daerah; d.
+memeriksa buku-buku, catatan-catatan dan dokumen-dokumen lain berkenaan dengan tindak pidana di bidang Retribusi Daerah; e.
+melakukan penggeledahan untuk mendapatkan bahan bukti pembukuan, pencatatan, dan dokumen-dokumen lain serta melakukan penyitaan terhadap bahan bukti tersebut; f.
+meminta bantuan tenaga ahli dalam rangka pelaksanaan tugas penyidikan tindak pidana di bidang Retribusi Daerah; g.
+menyuruh berhenti dan atau melarang seseorang meninggalkan ruangan atau tempat pada saat pemeriksaan sedang berlangsung dan memeriksa identitas orang, benda dan/atau dokumen yang dibawa; h.
+memotret seseorang yang berkaitan dengan tindak pidana Retribusi Daerah; i.
+memanggil orang untuk didengar keterangannya dan diperiksa sebagai tersangka atau saksi; j.
+menghentikan Penyidikan;dan k.
+melakukan tindakan lain yang perlu untuk kelancaran penyidikan tindak pidana di bidang Retribusi Daerah menurut hukum yang dapat dipertanggungjawabkan.
+(4) Penyidik sebagaimana dimaksud pada ayat (1) memberitahukan dimulainya penyidikan dan menyampaikan hasil penyidikannya kepada penuntut umum sesuai dengan ketentuan yang diatur dalam Undang-Undang Nomor 8 Tahun 1981 tentang Kitab Undang-Undang Hukum Acara Pidana (KUHAP).
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

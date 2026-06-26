@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0024
+NOMOR URUT GLOBAL : 24
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB XV — KETENTUAN LAIN  LAIN
+PASAL             : Pasal 21
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 18
+======================================================================
+
+Pasal 21 Pemerintah Daerah memfasilitasi tumbuh dan berkembangnya LPM melalui pemberian mekanisme kerja, bimbingan, pelatihan, arahan dan supervice.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

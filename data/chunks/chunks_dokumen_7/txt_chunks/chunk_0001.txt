@@ -1,0 +1,24 @@
+======================================================================
+CHUNK ID          : chunk_0001
+NOMOR URUT GLOBAL : 1
+PERDA             : No. 22 Tahun 1999
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Menimbang
+JUMLAH TOKEN      : 104
+======================================================================
+
+a.
+bahwa berdasarkan ketentuan Pasal 92 ayat (1) UndangUndang Nomor 22 Tahun 1999 tentang Pemerintah daerah, dalam penyelenggaraan pembangunan kawasan perkotaan, Pemerinta Daerah perlu mengikutsertakan masyarakat dan pihak swasta sebagai upaya pemberdayaan masyarakat; b.
+Bahwa Lembaga Ketahanan Masyarakat Desa (LKMD) yang selama ini berfungsi sebagai wadah partisipasi masyarakat Desa/Kelurahan dalam merencanakan dan melaksanakan pembangunan di kelurahan, dan seragam di seluruh Indonesia keberadaannya yang uniformitas, dimungkinkan untuk diganti dengan wadah yang lebih bernuansa pemberdayaan masyarakat; c.
+Bahwa untuk menjadi acuan dalam pembentukan Lembaga Pemberdayaan Masyarakat dimaksud huruf b di atas maka dipandang perlu menetapakan Peraturan Daerah tentang Pedoman Pembentukan Lembaga Pemberdayaan Masyarakat Dalam Kota Makassar:
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

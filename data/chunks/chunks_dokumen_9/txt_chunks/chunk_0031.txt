@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0031
+NOMOR URUT GLOBAL : 31
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB X — KETENTUAN PENUTUP
+PASAL             : Pasal 27
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 20
+======================================================================
+
+Pasal 27 Peraturan Pelaksanaan dari Peraturan Daerah ini ditetapkan paling lama 6 (enam) bulan terhitung sejak Peraturan Daerah ini diundangkan.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

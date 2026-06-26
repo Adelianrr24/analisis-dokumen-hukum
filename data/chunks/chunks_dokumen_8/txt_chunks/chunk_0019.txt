@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0019
+NOMOR URUT GLOBAL : 19
+PERDA             : No. 2 Tahun 2006
+ZONA              : ISI
+BAB               : BAB XI — PENGURANGAN, KERINGANAN DAN PEMBEBASAN
+PASAL             : Pasal 15
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 40
+======================================================================
+
+Pasal 15 (1) Walikota dapat memberikan pengurangan, keringanan dan pembebasan retribusi; (2) Pengurangan, keringanan dan pembebasan sebagaimana dimaksud ayat (1) Pasal ini diberikan dengan memperhatikan kemampuan wajib retribusi; (3) Tata cara pengurangan, keringanan dan pembebasan retribusi ditetapkan dengan Peraturan Walikota.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

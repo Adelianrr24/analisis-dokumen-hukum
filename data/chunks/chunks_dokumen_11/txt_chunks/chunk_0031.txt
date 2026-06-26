@@ -1,0 +1,27 @@
+======================================================================
+CHUNK ID          : chunk_0031
+NOMOR URUT GLOBAL : 31
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB IX — TATACARA PEMBETULAN, PEMBATALAN
+PASAL             : Pasal 29
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 190
+======================================================================
+
+Pasal 29 (1) Walikota, karena jabatan atau atas permohonan Wajib pajak, dapat : 1.a.
+Membetulkan SSKPD atau SKPDKB atau SKPDKBT atau STPD yang dalam penerbitannya terdapat kesalahan tulis, kesalahan hitung, dan atau kekeliruan dalam penerapan peraturan perundang-undangan perpajakan daerah; 1.b.
+Membatalkan atau mengurangkan ketetapan pajak yang tidak benar; 1.c.
+Mengurangkan atau menghapus sanksi administrasi berupa bunga, denda, dan kenaikan pajak yang terutang dalam hal sanksi tersebut dikenakan karena kekhilafan Wajib Pajak atau bukan karena kesahannya.
+(2) Permohonan pembetulan, pembatalan, pengurangan ketetapan dan penghapusan atau pengurangan sanksi administrasi atas SKPD, SKPDKB, SKPDKBT, dan STPD sebagaimana dimaksud pada ayat (1) dalam Pasal ini harus disampaikan secara tertulis oleh Wajib Pajak kepada Kepala Daerah atau Pejabat, selambatlambatnya 30 (tiga puluh) hari sejak tanggal diterima SKPD, SKPDKB, SKPDKBT, atau STPD dengan memberikan alasan yang jelas.
+(3) Walikota atau Pejabat, paling lama 3 (tiga) bulan sejak surat permohonan sebagaimana dimaksud pada ayat (2) dalam Pasal ini diterima, sudah harus memberikan keputusan.
+(4) Apabila setelah lewat 3 (tiga) bulan sebagaimana dimaksud pada ayat (3) dalam Pasal ini, Walikota atau Pejabat tidak memberikan keputusan, permohonan pembetulan, pembatalan, pengurangan ketetapan dan penghapusan atau pengurangan sanksi administrasi dianggap dikabulkan.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

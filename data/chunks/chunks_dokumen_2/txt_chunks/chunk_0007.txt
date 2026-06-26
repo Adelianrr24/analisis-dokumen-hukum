@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0007
+NOMOR URUT GLOBAL : 7
+PERDA             : No. 1 Tahun 1998
+ZONA              : ISI
+BAB               : BAB III — PEMBERIAN DISPENSASI JALAN
+PASAL             : Pasal 4
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 25
+======================================================================
+
+Pasal 4 Pemakaian Jalan Daerah oleh Kendaraan Bermotor yang mempunyai Muatan Sumbu Terberat (MST) dan atau dimensi melebihi ketentuan yang berlaku, harus dengan Dispensasi Jalan.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

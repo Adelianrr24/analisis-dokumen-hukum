@@ -1,0 +1,25 @@
+======================================================================
+CHUNK ID          : chunk_0012
+NOMOR URUT GLOBAL : 12
+PERDA             : No. 2 Tahun 2006
+ZONA              : ISI
+BAB               : BAB VI — PRINSIP DAN SSARAN PENETAPAN BESARNYA
+PASAL             : Pasal 9
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 35
+======================================================================
+
+Pasal 9 (1) Prinsip penetapan tariff retribusi meliputi jasa penerbitan izin; (2) Sasaran penetapan tariff retribusi dalam rangka menutupi : a.
+Biaya Administrasi; b.
+Biaya Pemeriksaan, Pengawasan dan Pengendalian; c.
+Biaya Percetakan; d.
+Biaya Pembinaan
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

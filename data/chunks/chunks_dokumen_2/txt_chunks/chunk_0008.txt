@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0008
+NOMOR URUT GLOBAL : 8
+PERDA             : No. 1 Tahun 1998
+ZONA              : ISI
+BAB               : BAB III — PEMBERIAN DISPENSASI JALAN
+PASAL             : Pasal 5
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 47
+======================================================================
+
+Pasal 5 (1) Untuk mendapatkan Dispensasi Jalan sebagaimana dimaksud Pasal 4 Peraturan Daerah ini, yang bersangkutan harus mengisi permohonan yang disiapkan oleh Kepala Daerah melalui Dinas Lalu Lintas dan Angkutan Jalan; (2) Permohonan dimaksud ayat (1) Pasal ini harus dilengkapi dengan surat persetujuan/pertimbangan dari Dinas Pekerjaan Umum.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

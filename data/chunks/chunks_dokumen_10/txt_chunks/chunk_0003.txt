@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0003
+NOMOR URUT GLOBAL : 3
+PERDA             : No. 14 Tahun 1992
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Memutuskan
+JUMLAH TOKEN      : 24
+======================================================================
+
+Menetapkan : PERATURAN DAERAH KOTAMADYA DAERAH TINGKAT II UJUNG PANDANG TENTANG LOKASI PUSAT PERGUDANGAN DAN PENGELOLAAN TERMINAL CARGO KOTAMADYA DAERAH TINGKAT II UJUNG PANDANG
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

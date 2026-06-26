@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0016
+NOMOR URUT GLOBAL : 16
+PERDA             : No. 1 Tahun 1998
+ZONA              : ISI
+BAB               : BAB VII — KETENTUAN PIDANA
+PASAL             : Pasal 13
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 24
+======================================================================
+
+Pasal 13 Pelanggaran atas Peraturan Daerah ini diancam dengan hukuman kurungan selama-lamanya 3 (tiga) bulan atau denda sebanyak-banyaknya Rp.
+50.000 (lima puluh ribu rupiah).
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

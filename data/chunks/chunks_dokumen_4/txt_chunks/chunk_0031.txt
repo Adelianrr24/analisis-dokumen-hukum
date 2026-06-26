@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0031
+NOMOR URUT GLOBAL : 31
+PERDA             : No. 28 Tahun 2009
+ZONA              : ISI
+BAB               : BAB XIII — INSENTIF PEMUNGUTAN
+PASAL             : Pasal 27
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 52
+======================================================================
+
+Pasal 27 (1) Instansi yang melaksanakan pemungutan retribusi dapat diberi insentif atas dasar pencapaian kinerja tertentu.
+(2) Pemberian insentif sebagaimana dimaksud pada ayat (1) ditetapkan melalui Anggaran Pendapatan dan Belanja Daerah.
+(3) Tata cara pemberian dan pemanfaatan insentif sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Walikota dengan berpedoman kepada Peraturan perundang-undangan.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

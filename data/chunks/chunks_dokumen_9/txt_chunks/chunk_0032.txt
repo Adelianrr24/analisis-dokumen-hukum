@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0032
+NOMOR URUT GLOBAL : 32
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB X — KETENTUAN PENUTUP
+PASAL             : Pasal 28
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 27
+======================================================================
+
+Pasal 28 Peraturan Daerah ini mulai berlaku pada tanggal diundangkan.
+Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Daerah ini dengan penempatannya dalam Lembaran Daerah Kota Makassar.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

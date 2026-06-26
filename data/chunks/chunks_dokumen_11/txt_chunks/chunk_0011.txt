@@ -1,0 +1,24 @@
+======================================================================
+CHUNK ID          : chunk_0011
+NOMOR URUT GLOBAL : 11
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB IV — WILAYAH DAN TATA CARA PEMUNGUTAN
+PASAL             : Pasal 9
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 80
+======================================================================
+
+Pasal 9 (1) Pajak dipungut berdasarkan penetapan Walikota atau dibayar sendiri oleh Wajib Pajak.
+(2) Wajib Pajak memenuhi kewajiban pajak yang dipungut dengan menggunakan SKPD atau dokumen lain yang dipersamakan.
+(3) Wajib Pajak memenuhi kewajiban pajak yang dibayar sendiri dengan menggunakan SPPD, SKPDKB, dan atau SKPDKBT.
+(4) Terhadap wajib pajak sebagaimana dimaksud pada ayat (2) dan pada ayat (3) dalam Pasal ini dapat diterbitkan STPD, Surat Keputusan pembatalan, Surat Keputusan Keberatan dan Putusan Banding sebagai dasar pemungutan dan penyetoran pajak.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

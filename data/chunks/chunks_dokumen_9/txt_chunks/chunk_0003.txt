@@ -1,0 +1,27 @@
+======================================================================
+CHUNK ID          : chunk_0003
+NOMOR URUT GLOBAL : 3
+PERDA             : No. 7 Tahun 2015
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Mengingat
+JUMLAH TOKEN      : 266
+======================================================================
+
+Undang-Undang Nomor 30 Tahun 2014 tentang Administrasi Pemerintahan (Lembaran Negara Republik Indonesaia Tahun 2014 Nomor 292, Tambahan Lembaran Negara Republik Indonesia Nomor 5601); 11.
+Peraturan Pemerintah Nomor 51 Tahun 1971 tentang Perubahan Batas-batas Daerah Kotamadya Makassar dan Kabupaten Gowa, Maros dan Pangkajene dan Kepulauan dalam Lingkungan Daerah Propinsi Sulawesi Selatan (Lembaran Negara Republik Indonesia Tahun 1971 Nomor 65, Tambahan Lembaran Negara Republik Indonesia Tahun 1971 Nomor 2970); 12.
+Peraturan Pemerintah Nomor 86 Tahun 1999 tentang Perubahan Nama Kota Ujung Pandang menjadi Kota Makassar dalam Wilayah Propinsi Sulawesi Selatan (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 193); 13.
+Peraturan Pemerintah Nomor 58 Tahun 2005 tentang Pengelolaan Keuangan Daerah (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 4578); 14.
+Peraturan Pemerintah Nomor 42 Tahun 2013 tentang Syarat dan Tata Cara Pemberian Bantuan Hukum Dan Penyaluran Dana Bantuan Hukum (Lembaran Negara Republik Indonesia Tahun 2013 Nomor 98, Tambahan Lembaran Negara Republik Indonesia Nomor 5421); 15.
+Peraturan Menteri Dalam Negeri Nomor 13 Tahun 2006 tentang Pengelolaan Keuangan Daerah sebagaimana telah diubah dengan Peraturan Menteri Dalam Negeri Nomor 21 Tahun 2011 tentang Perubahan kedua Peraturan Menteri Dalam Negeri Nomor 13 Tahun 2006 tentang Pengelolaan Keuangan Daerah (Berita Negara Tahun 2011 Nomor 310); 16.
+Peraturan Daerah Kota Makassar Nomor 3 Tahun 2009 tentang Pembentukan Organisasi Perangkat Daerah Kota Makassar (Lembaran Daerah Kota Makassar Nomor 3 Tahun 2009) sebagaimana telah diubah dengan Peraturan Daerah Kota Makassar Nomor 2 Tahun 2012 tentang Perubahan Peraturan Daerah Kota Makassar Nomor 3 Tahun 2009 tentang Pembentukan dan Susunan Organisasi Perangkat Daerah Kota Makassar (Lembaran Daerah Kota Makassar Tahun 2011 Nomor 2);
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

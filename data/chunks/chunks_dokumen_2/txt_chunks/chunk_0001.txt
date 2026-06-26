@@ -1,0 +1,24 @@
+======================================================================
+CHUNK ID          : chunk_0001
+NOMOR URUT GLOBAL : 1
+PERDA             : No. 1 Tahun 1998
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Menimbang
+JUMLAH TOKEN      : 93
+======================================================================
+
+a.
+bahwa sejalan dengan perkembangan pembangunan Kotamadya Daerah Tingkau II Ujung Pandang sebagai Kota Raya Metropolitan, maka Jalan Daerah dalam Kotamadya Daerah Tingkat II Ujung Pandang harus tetap terpelihara kondisinya; b.
+bahwa pemakain jalan oleh kendaraan yang tidak sesuai dengan kelasnya dapat mempercepat terjadinya proses kerusakan jalan, maka dipandang perlu untuk dikenakan pungutan yang diharapkan dapat digunakan untuk membiayai pemeliharaan/perbaikan jalan; c.
+bahwa sehubungan dengan hal tersebut huruf a dan b diatas, perlu ditetapkan Peraturan Daerah Kotamadya Daerah Tingkat II Ujung Pandang tentang Klasifikasi dan Dispensasi Jalan Kotamadya Daerah Tingkat II Ujung Pandang.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

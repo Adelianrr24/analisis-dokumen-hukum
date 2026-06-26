@@ -1,0 +1,25 @@
+======================================================================
+CHUNK ID          : chunk_0028
+NOMOR URUT GLOBAL : 28
+PERDA             : No. 22 Tahun 1999
+ZONA              : PENUTUP
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Pengesahan
+JUMLAH TOKEN      : 50
+======================================================================
+
+Ditetapkan di Makassar Pada Tanggal 13 Oktober 2001 WALIKOTA MAKASSAR ttd H.
+B.
+Amiruddin Maula Diundangkan di Makassar Pada Tanggal 13 Oktober 2001 SEKRETARIS DAERAH KOTA MAKASSAR ttd H.
+M.
+FARID SUAIB Pangkat : NIP : Lembaran Daerah Kota Makassar Nomor : 84 Tahun 2001 Seri D Nomor : 49
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

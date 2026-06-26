@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0012
+NOMOR URUT GLOBAL : 12
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB IV — PEMBERIAN BANTUAN HUKUM
+PASAL             : Pasal 8
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 35
+======================================================================
+
+Pasal 8 Pemberian Bantuan Hukum oleh Pemberi Bantuan Hukum kepada Penerima Bantuan Hukum diberikan hingga masalah Hukumnya selesai dan/atau perkaranya telah memunyai kekuatan Hukum tetap, selama penerima Bantuan Hukum tersebut tidak mencabut surat kuasa khusus.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

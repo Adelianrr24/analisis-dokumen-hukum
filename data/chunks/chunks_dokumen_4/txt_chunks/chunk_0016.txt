@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0016
+NOMOR URUT GLOBAL : 16
+PERDA             : No. 28 Tahun 2009
+ZONA              : ISI
+BAB               : BAB V — PENETAPAN RETRIBUSI
+PASAL             : Pasal 12
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 62
+======================================================================
+
+Pasal 12 (1) Retribusi yang terutang dipungut dengan menggunakan SKRD atau dokumen lainnya yang dipersamakan.
+(2) Apabila berdasarkan hasil pemeriksaan dan ditemukan data baru atau data yang semula belum terungkap yang menyebabkan penambahan jumlah retribusi yang terutang, maka ditagih dengan menggunakan STRD.
+(3) Bentuk isi, dan tata cara penerbitan SKRD atau dokumen lain yang dipersamakan sebagaimana dimaksud ayat (1) ditetapkan oleh Walikota.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,25 @@
+======================================================================
+CHUNK ID          : chunk_0008
+NOMOR URUT GLOBAL : 8
+PERDA             : No. 10 Tahun 2006
+ZONA              : ISI
+BAB               : BAB VI — PENYERAHAN BANTUAN
+PASAL             : Pasal 6
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 112
+======================================================================
+
+Pasal 6 Penyerahan bantuan dilaksanakan oleh Kepala Kantor Kesatuan Bangsa atas nama Walikota kepada Bendahara DPD dan disaksikan oleh Ketua DPD dengan harus memenuhi persyaratan administrasi : a.
+Surat Keterangan Bank yang menyatakan memiliki Nomor Rekening Bank atas nama DPD; b.
+Surat tanda terima uang bantuan berupa kwitansi yang ditandatangani diatas Materai dan dicap oleh Ketua dan Bendahara DPD disetujui dan ditandatangani oleh pengguna anggaran dan pemegang kas; c.
+Berita Acara Penyerahan bantuan dibuat dalam rangkap 4 (empat) yang ditandatangani oleh Kepala Kantor Kesatuan Bangsa sebagai Pihak Pertama, Ketua dan Bendahara DPD sebagai Pihak Kedua; d.
+Bentuk Bertita Acara serah terima bantuan sebagaimana dimaksud huruf c, tercantum dalam Lampiran II Peraturan Daerah.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

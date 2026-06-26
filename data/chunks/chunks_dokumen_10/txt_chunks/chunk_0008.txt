@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0008
+NOMOR URUT GLOBAL : 8
+PERDA             : No. 14 Tahun 1992
+ZONA              : ISI
+BAB               : BAB III — P E N G E L O L A A N
+PASAL             : Pasal 5
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 41
+======================================================================
+
+Pasal 5 (1) Pengelolaan Terminal Cargo Pemda diatur oleh Kepala daerah ; (2) Untuk Pengelolaan Terminal Cargo Pemda, Kepala Daerah dapat mengadakan kerjasama dengan Pihak Ketiga; (3) Bentuk dan syarat-ayarat kerjasama yang dimaksud ayat (2) Pasal ini ditetapkan oleh Kepala Daerah.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

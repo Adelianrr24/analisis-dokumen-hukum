@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0008
+NOMOR URUT GLOBAL : 8
+PERDA             : No. 2 Tahun 2006
+ZONA              : ISI
+BAB               : BAB III — NAMA, OBYEK, DAN WAJIB RETRIBUSI
+PASAL             : Pasal 5
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 13
+======================================================================
+
+Pasal 5 Subyek retribusi adalah orang atau badan hokum yang menerima pelayanan izin.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

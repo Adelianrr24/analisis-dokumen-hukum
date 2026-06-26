@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0005
+NOMOR URUT GLOBAL : 5
+PERDA             : No. 10 Tahun 2006
+ZONA              : ISI
+BAB               : BAB III — BANTUAN KEUANGAN
+PASAL             : Pasal 3
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 23
+======================================================================
+
+Pasal 3 Besarnya bantuan sebagaimana dimaksud dalam Pasal 2 ayat (2) ditetapkan sebesar Rp.
+19.000.000,- (Sembilan belas juta rupiah) setiap kursi pertahun ;
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

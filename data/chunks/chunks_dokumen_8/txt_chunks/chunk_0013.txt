@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0013
+NOMOR URUT GLOBAL : 13
+PERDA             : No. 2 Tahun 2006
+ZONA              : ISI
+BAB               : BAB VII — STRUKTUR DAN BESARNYA TARIF RETRIBUSI
+PASAL             : Pasal 10
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 21
+======================================================================
+
+Pasal 10 Besarnya tarif retribusi izin sebagaimana dimaksud dalam Peraturan Daerah ini adalah Rp.
+200,- / kg (dua ratus rupiah perkilogram)
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

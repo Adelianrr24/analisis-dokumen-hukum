@@ -1,0 +1,20 @@
+{
+  "file_input": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/data/dokumen perda/perda_08.pdf",
+  "metadata": {
+    "jenis": "Peraturan Daerah",
+    "instansi": "PERATURAN DAERAH KOTA MAKASSAR",
+    "nomor": "2",
+    "tahun": "2006",
+    "tentang": "PENGATURAN PERDAGANGAN BARANG BEKAS LAYAK PAKAI YANG BERASAL DARI LUAR KOTA MAKASSAR BAGIAN HUKUM SEKRETARIAT DAERAH KOTA MAKASSAR TAHUN 2006 LEMBARAN DAERAH KOTA MAKASSAR NOMOR 2 TAHUN 2006 PERATURAN DAERAH KOTA MAKASSAR NOMOR 2 TAHUN 2006 TENTANG PENGATURAN PERDAGANGAN BARANG BEKAS LAYAK PAKAI YANG BERASAL DARI LUAR KOTA MAKASSAR"
+  },
+  "total_unit": 26,
+  "total_chunk": 26,
+  "rata_token": 74.5,
+  "min_token": 13,
+  "maks_token": 415,
+  "output": {
+    "json": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/chunks_lengkap.json",
+    "csv": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/chunks_ringkas.csv",
+    "txt_dir": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/txt_chunks"
+  }
+}

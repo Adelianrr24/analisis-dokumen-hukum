@@ -1,0 +1,20 @@
+{
+  "file_input": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/data/dokumen perda/perda_09.pdf",
+  "metadata": {
+    "jenis": "Peraturan Daerah",
+    "instansi": "WALIKOTA MAKASSAR",
+    "nomor": "7",
+    "tahun": "2015",
+    "tentang": "PENYELENGGARAAN BANTUAN HUKUM"
+  },
+  "total_unit": 32,
+  "total_chunk": 33,
+  "rata_token": 91.9,
+  "min_token": 9,
+  "maks_token": 380,
+  "output": {
+    "json": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/chunks_lengkap.json",
+    "csv": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/chunks_ringkas.csv",
+    "txt_dir": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/txt_chunks"
+  }
+}

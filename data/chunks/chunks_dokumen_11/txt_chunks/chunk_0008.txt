@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0008
+NOMOR URUT GLOBAL : 8
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB III — DASAR PENGEANAAN DAN TARIF PAJAK
+PASAL             : Pasal 6
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 23
+======================================================================
+
+Pasal 6 Besarnya pokok pajak dihitung dengan cara mengalihkan tarif pajak dimaksud Pasal 5 dengan dasar pengenaan pajak pajak dimaksud dalam Pasal ini.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

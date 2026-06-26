@@ -1,0 +1,62 @@
+======================================================================
+CHUNK ID          : chunk_0003
+NOMOR URUT GLOBAL : 3
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB I — KETENTUAN UMUM
+PASAL             : Pasal 1
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 613
+======================================================================
+
+Pasal 1 (1) Dalam Peraturan Daerah ini yang dimaksud dengan : a.
+Daerah adalah Kota Makassar.
+b.
+Walikota adalah Walikota Makassar.
+c.
+Pejabat adalah Pegawai yang diberi tugas tertentu dibidang perpajakan daerah sesuai Peraturan Perundang-undangan yang berlaku.
+d.
+Pajak Parkir yang selanjutnya disebut Pajak adalah pungutan yang dikenakan atas penyelengaraan usaha tempat parker yang dikelola Orang atau Badan.
+e.
+Tempat parker adalah tempat/lokasi parker yang berada diluar badan jalan yang disediakan berkaitan dengan pokok usaha maupun yang disediakan sebagai suatu usaha, termasuk penyediaan tempat penitipan kendaraan bermotor dan garasi kendaraan bermotor yang memungut pembayaran uang jasa perparkiran sebagai usaha pokoknya maupun tidak memungut (pelayanan gratis) tetapi menunjang dan berkaitan dengan usaha pokonya.
+f.
+Badan adalah sekumpulan orang dan/atau modal yang merupakan kesatuan yang melakukan usaha maupun yang tidak melakukan usaha yang meliputi Perseroan Terbatas, Perseroan Komanditer, Perseroan lainnya, Badan Usaha Milik Negara atau Daerah dengan nama dan dalam bentuk apapun, Perkumpulan, yayasan, Organisasi Massa, Organisasi Sosial Politik, Lembaga atau Organisasi yang sejenisnya.
+g.
+Parkir adalah keadaan tidak bergerak suatu kendaraan bermotor yang bersifat sementara.
+h.
+Kendaraan bermotor adalah kendaraan yang digerakkan oleh peralatan tehnik yang berada pada kendaraan itu termasuk kendaraan gandengan atau kereta tempelan yang dirangkaikan dengan kendaraan bermotor.
+i.
+Surat Pemberitahuan Pajak daerah, yang dapat disingkat SPTPD, adalah surat yang oleh Wajib Pajak digunakan untuk melaporkan penghitungan dan/atau kewajiban pembayaran pajak menurut ketentuan peraturan perundang-undangan Perpajakan Daerah.
+j.
+Surat Setoran Pajak Daerah, yang dapat disingkat SSPD, adalah surat yang oleh Wajib Pajak digunakan untuk melakukan pembayaran atau penyetoran pajak yang terutang ke Kas Daerah atau ke tempat pembayaran lain yang ditunjuk oleh Kepala Daerah.
+k.
+Surat Ketetapan Pajak Daerah, yang dapat disingkat SKPD, adalah surat ketetapan pajak yang menentukan besarnya jumlah pokok pajak.
+l.
+Surat Ketetapan Pajak Daerah Kurang Bayar, yang dapat disingkat SKPDKB, adalah surat ketetapan pajak yang menentukan besarnya jumlah pokok pajak, jumlah kredit pajak, jumlah kekurangan pembayaran pokok pajak, besarnya sanksi administrasi, dan jumlah yang masih harus dibayar.
+m.
+Surat Ketetapan Daerah Kurang Bayar Tambahan, yang dapat disingkat SKPDKBT, adalah surat ketetapan pajak yang menentukan tambahan atas jumlah pajak yang telah ditetapkan.
+n.
+Surat Ketetapan Pajak Daerah Lebih Bayar, yang dapat disingkat SKPDLB, adalah surat ketetapan pajak yang menentukan jumlah kelebihan pembayaran pajak karena jumlah kredit pajak lebih besar daripada pajak yang terutang atau tidak seharusnya terutang.
+o.
+Surat Ketetapan Pajak daerah NIhir, yang dapat disingkat SKPDN, adalah surat ketetapan pajak yang menentukan jumlah pokok pajak sama besarnya dengan jumlah kredit pajak atau pajak tidak terutang dan tidak ada kredit pajak.
+p.
+Surat Tagihan Pajak Daerah, yang dapat disingkat STPD, adalah surat untuk melakukan tagihan pajak dan/atau sanksi administrasi berupa bunga dan/atau denda.
+q.
+Surat Keputusan Pembetulan adalah surat keputusan yang membetulkan kesalahan tulis, kesalahan hitung dan/atau kekeliruan dalam penerapan ketentuan tertentu dalam peraturan perundang-undangan Perpajakan Daerah yang terdapat dalam Surat Ketetapan Pajak Daerah Kurang Bayar, Surat Ketetapan Pajak Daerah Lebih Bayar, Surat Ketetapan Pajak Daerah Nihil atau Surat Tagihan Pajak Daerah.
+r.
+Surat Keputusan Keberatan adalah keputusan atas keberatan terhadap Surat Ketetapan Pajak Daerah, Surat Ketetapan Pajak Daerah Kurang Bayar, Surat Ketetapan Pajak Daerah Kurang Bayar Tambahan, Surat Ketetapan Pajak Daerah Nihil atau terhadap pemotongan atau pemungutan oleh pihak ketiga yang diajukan oleh Wajib Pajak.
+s.
+Putusan Banding adalan putusan badan penyelesaian sengketa pajak atas banding terhadap Surat Keputusan Keberatan yang diajukan oleh Wajib Pajak.
+t.
+Pembukuan adalah suatu proses pencacatan yang dilakukan secara teratur untuk mengumpulkan data dan informasi keuangan yang meliputi harta, kewajiban, modal, penghasilan dan biaya, serta jumlah harta perolehan dan penyerahan barang atau jasa, yang ditutup dengan menyusun laporan keuangan berupa neraca dan laporan rugi-laba pada setiap Tahun Pajak bearkhir.
+u.
+Surat Paksa adalah Surat Perintah membayar uatng pajak dan biaya penagihan pajak.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

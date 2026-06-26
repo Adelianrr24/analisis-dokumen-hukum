@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0025
+NOMOR URUT GLOBAL : 25
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB XV — KETENTUAN LAIN  LAIN
+PASAL             : Pasal 22
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 32
+======================================================================
+
+Pasal 22 Dalam rangka pelaksanaanketentuan Pasal 21, setiap pembentukan LPM sebagaimana dimaksud Pasal 2 disampaikan oleh pengurus kepada Walikota melalui Lurah dengan tembusan kepada Camat paling lambat 7 (tujuh) hari smenjak pemberitahuan.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,25 @@
+======================================================================
+CHUNK ID          : chunk_0016
+NOMOR URUT GLOBAL : 16
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB VI — ANGGARAN BANTUAN HUKUM
+PASAL             : Pasal 12
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 90
+======================================================================
+
+Pasal 12 (1) Pemberi Bantuan Hukum mengajukan rencana Anggaran Penyelenggaraa Bantuan Hukum kepada Walikota pada tahun anggaran sebelum tahun anggaran pelaksanaan bantuan Hukum.
+(2) Pengajuan rencana Anggaran Penyelenggaraan Bantuan Hukum sebagaimana dimaksud pada ayat (1) paling sedikit memuat : a.
+Identitas Pemberi Bantuan Hukum; b.
+Sumber pendanaan pelaksanaan Bantuan Hukum, bersumber dari APBD maupun non APBD; dan c.
+Rencana pelaksanaan Bantuan Hukum Litigasi dan Nonlitigasi sesuai dengan misi dan tujuan Pemberi Bantuan Hukum; (3) Ketentuan lebih lanjut mengenai tata cara pengajuan rencana Anggaran Penyelenggaraan Bantuan Hukum diatur dengan Peraturan Walikota.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

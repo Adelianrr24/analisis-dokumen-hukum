@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0008
+NOMOR URUT GLOBAL : 8
+PERDA             : No. 2 Tahun 1964
+ZONA              : ISI
+BAB               : BAB III — KETENTUAN PENUTUP
+PASAL             : Pasal 5
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 27
+======================================================================
+
+Pasal 5 Peraturan daerah ini mulai berlaku sejak tanggal diundangkan.
+Agar setiap orang dapat mengetahui, memerintahkan pengundangan Peraturan daerah ini dengan penempatannya dalam Lembaran Daerah Kota Makassar
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

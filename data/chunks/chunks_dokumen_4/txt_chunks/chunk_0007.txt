@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0007
+NOMOR URUT GLOBAL : 7
+PERDA             : No. 10 Tahun 2006
+ZONA              : ISI
+BAB               : BAB V — PENELITIAN DAN PEMERIKSAAN KELENGKAPAN
+PASAL             : Pasal 5
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 151
+======================================================================
+
+Pasal 5 (1) Penelitian dan Pemeriksaan kelengkapan administrasi pengajuan, penyerahan dan penggunaan bantuan keuangan kepada Partai Politik di Daerah Kota Makassar dilakukan oleh Tim Peneliti dan Pemeriksa Persyaratan Administrasi Pengajuan, Penyerahan dan Penggunaan Bantuan Keuangan kepada Partai Politik tingkat Daerah; (2) Tim Peneliti sebagaimana dimaksud pada ayat (1) diketahui Kepala Kantor Kesatuan Bangsa dan anggotanya terdiri dari unsur Komisi Pemilihan Umum Daerah dan Instansi Daerah terkait; (3) Pembentukan Tim Peneliti dan Pemeriksa sebagaimana dimaksud ayat (2) ditetapkan dengan Keputusan Walikota; (4) Hasil Penelitian Tim Peneliti dan Pemeriksa sebagaimana dimaksud ayat (1) dituangkan dalam Berita Acara hasil penelitian dan pemeriksaan; (5) Format Berita Acara hasil Penelitian dan Pemeriksaan sebagaimana dimaksud ayat (4) tercantum dalam Lampiran I Peraturan Daerah ini; (6) Penendatanganan Berita Acara hasil Penelitian dan Pemeriksaan dilaksanakan dalam suatu rapat tim dan dianggap sah apabila dihadiri sekurang-kurangnya 50 % + 1 Anggota Tim; (7) Biaya Penelitian dan Pemeriksaan dibebankan pada APBD.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

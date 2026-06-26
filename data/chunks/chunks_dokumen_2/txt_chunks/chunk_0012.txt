@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0012
+NOMOR URUT GLOBAL : 12
+PERDA             : No. 1 Tahun 1998
+ZONA              : ISI
+BAB               : BAB V — TATA CARA PEMUNGUTAN DAN
+PASAL             : Pasal 9
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 57
+======================================================================
+
+Pasal 9 (1) Kendaraan bermotor yang menggunakan jalan Daerah yang melebihi Muatan Sumbu Terberat (MST) dan atau dimensi tidak diperbolehkan melanjutkan perjalanan sebelum melunasi pembayaran Retribusi Dispensasi Jalan yang menjadi kewajibannya; (2) Bagi Kendaraan bermotor yang memakai/menggunakan/melewati jalan dimaksud ayat (1) Pasal ini tanpa melunasi kewajibannya, dikenakan denda 100% (seratus persen) dari tariff yang berlaku untuk itu.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

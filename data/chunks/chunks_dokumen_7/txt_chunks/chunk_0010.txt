@@ -1,0 +1,28 @@
+======================================================================
+CHUNK ID          : chunk_0010
+NOMOR URUT GLOBAL : 10
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB V — PEMBENTUKAN RT
+PASAL             : Pasal 7
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 77
+======================================================================
+
+Pasal 7 (1) RT sebagaimana dimaksud Pasal 6 mempunyai tugas : 1.a.
+Membantu menjalankan tugas pelayanan kepada masyarakat yang menjadi tanggung jawab pemerintah; 1.b.
+Memelihara kerukunan hidup warga; 1.c.
+Menyusun rencana dan melaksanakan pembangunan dengan mengembangkan aspirasi dan swadaya murni masyarakat.
+(2) RT sebagaimana dimaksud ayat (1) Pasal ini dalam melaksanakan tugas mempunyai fungsi : 2.a.
+Pengkoordinasian antar warga; 2.b.
+Pelaksanaan dalam menjembatani hubungan antar sesame anggota masyarakat dalam pemerintah; 2.c.
+Penanganan masalah-masalah kemasyarakatan yang dihadapi warga.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

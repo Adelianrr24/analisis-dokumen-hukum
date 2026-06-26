@@ -1,0 +1,57 @@
+======================================================================
+CHUNK ID          : chunk_0013
+NOMOR URUT GLOBAL : 13
+PERDA             : No. 10 Tahun 2006
+ZONA              : PENUTUP
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Pengesahan
+JUMLAH TOKEN      : 380
+======================================================================
+
+Ditetapkan di Makassar Pada tanggal 03 Oktober 2006 WAKIL WALIKOTA MAKASSAR, H.
+A.
+HERRY ISKANDAR Diundangkan di Makassar Pada tanggal 05 Oktober 2006 SEKRETARIS DAERAH KOTA MAKASSAR, H.
+SUPOMO GUNTUR LEMBARAN DAERAH KOTA MAKASSAR NOMOR 10 TAHUN 2006 SERI A NOMOR 1.
+FILE : PERDA PARPOL PROPINSI HK-06 LAMPIRAN I : PERATURAN DAERAH KOTA MAKASSAR NOMOR : 10 TAHUN 2006 TANGGAL : 3 OKTOBER 2006 BERITA ACARA PENELITIAN DAN PEMERIKSAAN PERSYARATAN ADMINISTRASI PENGAJUAN BANTUAN KEUANGAN PARTAI POLITIK PESERTA PEMILU TAHUN 2004 NOMOR : Pada hari ini .
+tanggal .
+Bulan ...
+tahun Tim Penelitian dan Pemeriksaan Persyaratan Administrasi yang dibentuk berdasarkan Keputusan Walikota Makassar Nomor Tahun .
+Tanggal..
+telah melaksanakan Penelitian dan Pemeriksaan Persyaratan Administrasi Bantuan Keuangan Partai Politik Tahun yang diajukan oleh DPD Berdasarkan hasil Penelitian dan Pemeriksaan Persyaratan Administrasi Pengajuan, Penyerahan, dan Penggunaan Bantuan Keuangan Kepada Partai Politik Tim menyatakan bahwa Partai Politik Telah memenuhi persyaratan untuk mendapatkan bantuan keuangan dari Pemerintah yang didasarkan pada hasil perolehan kursi pada Pemilihan Umum Tahun 2004 sebanyak ..
+X Rp.
+19.000.000,- = Rp.
+Demikian Berita Acara Hasil Penelitian dan Pemeriksaan ini dibuat untuk dapat dipergunakan sebagaimana mestinya.
+, TIM PENELITIAN DAN PEMERIKSAAN PERSYARATAN ADMINISTRASI BANTUAN KEUANGAN KEPADA PARTAI POLITIK 1.
+Ketua (..) 2.
+Sekretaris (..) 3.
+Anggota (..) 4.
+Anggota (..) 5.
+Anggota (..) 6.
+Anggota (..) 7.
+Anggota (..) WAKIL WALIKOTA MAKASSAR, H.
+A.
+HERRY ISKANDAR LAMPIRAN II : PERATURAN DAERAH KOTA MAKASSAR NOMOR : 10 TAHUN 2006 TANGGAL : 3 OKTOBER 2006 BERITA ACARA PENELITIAN DAN PEMERIKSAAN PERSYARATAN ADMINISTRASI PENGAJUAN BANTUAN KEUANGAN PARTAI POLITIK PESERTA PEMILU TAHUN 2004 NOMOR : Pada hari ini tanggal bulan Tahun .
+Yang bertanda tangan dibawah ini : 1.
+Walikota Makassar selanjutnya disebut Pihak Pertama.
+2.
+Ketua dan Bendahara DPD Partai ..
+selanjutnya disebut Pihak Kedua.
+Dengan ini menyatakan bahwa Pihak Pertama telah meyerahkan Bantuan Keuangan Partai Politik Tahun .
+Kepada DPD Partai .
+Sejumlah Rp.
+.
+dan pihak Pihak Kedua telah menerima bantuan keuangan tersebut dari Kas Daerah Kota Makassar melalui rekening Bank Partai Politik ..
+Berita Acara serah terima di dinyatakan sah setelah Cop SPM Giro Bak dari Kas Daerah Propinsi Sulawesi Selatan diterima oleh DPD Partai yang bersangkutan.
+Pihak Kedua Pihak Pertama DPD Partai An.
+Walikota Makassar Ketua Kepala Kantor Kesatuan Bangsa (.) (..) Bendahara () WAKIL WALIKOTA MAKASSAR H.
+A.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

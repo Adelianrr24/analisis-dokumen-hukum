@@ -1,0 +1,24 @@
+======================================================================
+CHUNK ID          : chunk_0001
+NOMOR URUT GLOBAL : 1
+PERDA             : No. 13 Tahun 2002
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Menimbang
+JUMLAH TOKEN      : 145
+======================================================================
+
+a.
+bahwa dengan ditetapkannya Undang-Undang Nomor 34 Tahun 2000 tentang Perubahan atas Undang-Undang Nomor 18 Tahun 1997 tentang Pajak Daerah dan Retribusi Daerah (Lembaran Negara Republik Indonesia Tahun 2000 Nmor 246, Tambahan Lembaran Negara Republik Indonesia Nomor 4048), dan Peraturan pemerintah Nomor 56 Tahun 2001 tentang Pajak Parkir, Pajak Parkir merupakan salah satu sumber pendapatan Asli Daerah; b.
+bahwa dalam rangka pengawasan dan pengendalian penyelenggara uasaha jasa perparkirana, maka terhadap usaha perparkiran yang dikelola oleh Badan atau Perseorangan perlu mendapat izin dari Pemerintah Kota Makassar, dan terhadap pengelola jasa perparkiran yang telah mendapat izin baik yang memungut uang jasa perparkiran sebagai usaha pokoknya maupun tidak memungut (pelayanan gratis) tetapi menunjang dan berkaitan dengan usaha pokoknya, berkewajiban membayar Pajak Parkir yang besarnya ditetapkan dengan Pearturan Daerah; c.
+bahwa untuk maksud tersebut pada huruf a dan b diatas, perlu ditetapkan Peraturan Daerah Kota Makassar tentang Pajak Parkir.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0018
+NOMOR URUT GLOBAL : 18
+PERDA             : No. 2 Tahun 2006
+ZONA              : ISI
+BAB               : BAB X — TATA CARA PEMUNGUTAN DAN PENAGIHAN
+PASAL             : Pasal 14
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 18
+======================================================================
+
+Pasal 14 Tata cara pemungutan dan penagihan retribusi ditetapkan oleh Walikota dengan berpedoman pada ketentuan perundang-undangan yang berlaku.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

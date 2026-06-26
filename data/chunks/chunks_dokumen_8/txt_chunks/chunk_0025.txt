@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0025
+NOMOR URUT GLOBAL : 25
+PERDA             : No. 2 Tahun 2006
+ZONA              : ISI
+BAB               : BAB XVI — KETENTUAN PENUTUP
+PASAL             : Pasal 21
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 27
+======================================================================
+
+Pasal 21 Peraturan Daerah ini mulai berlaku sejak tanggal diundangkan.
+Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Daerah ini dengan penempatannya dalam Lembaran Daerah Kota Makassar.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

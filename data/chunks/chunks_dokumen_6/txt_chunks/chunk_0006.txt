@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0006
+NOMOR URUT GLOBAL : 6
+PERDA             : No. 2 Tahun 1964
+ZONA              : ISI
+BAB               : BAB I — HARI JADI DAN PERINGATAN
+PASAL             : Pasal 3
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 23
+======================================================================
+
+Pasal 3 Setiap tanggal 9 bulan Nopember tahun yang sedang berjalan, diperingati oleh Pemerintah Kota dan warga masyarakat sebagai Hari Jadi Kota Makassar.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0022
+NOMOR URUT GLOBAL : 22
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB XIV — KETENTUAN PERALIHAN
+PASAL             : Pasal 19
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 21
+======================================================================
+
+Pasal 19 LPM, RW, dan RT yang ada pada setiap Kelurahan masih melaksanakan tugas sampai terbentuknya pengurus berdasarkan Peraturan Daerah ini.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

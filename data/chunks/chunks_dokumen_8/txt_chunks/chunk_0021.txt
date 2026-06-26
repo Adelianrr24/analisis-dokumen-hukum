@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0021
+NOMOR URUT GLOBAL : 21
+PERDA             : No. 2 Tahun 2006
+ZONA              : ISI
+BAB               : BAB VIII — MASA RETRIBUSI
+PASAL             : Pasal 17
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 61
+======================================================================
+
+Pasal 17 (1) Dalam hal wajib Retribusi tidak membayar tepat pada waktunya atau kurang membayar, dikenakan sanksi berupa bunga sebesar 2 % (dua persen) setiap bulan dari Retribusi yang terutang atau kurang dibayar dan ditagih dengan menggunakan STRD; (2) Dalam hal pemegang izin tidak melaksanakan ketentuan sebagaimana yang termuat didalam izin yang telah diberikan, maka Walikota dapat mencabut izin yang bersangkutan.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

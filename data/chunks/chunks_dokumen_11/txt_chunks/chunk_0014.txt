@@ -1,0 +1,26 @@
+======================================================================
+CHUNK ID          : chunk_0014
+NOMOR URUT GLOBAL : 14
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB IV — WILAYAH DAN TATA CARA PEMUNGUTAN
+PASAL             : Pasal 12
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 116
+======================================================================
+
+Pasal 12 (1) Walikota dapat menerbitkan-STPD apabila : 1.a.
+Pajak dalam tahun berjalan tidak atau kurang dibayar; 1.b.
+Dari hasil penelitian SPTPD terdapat kekurangan pembayaran sebagai akibat salah tulis dan atau salah hitung; 1.c.
+Wajib Pajak dikenakan sanksi administrasi berupa bunga dan atau denda.
+(2) Jumlah kekurangan pajak daerah yang terutang dalam STPD sebagaimana dimaksud pada ayat (1) huruf a dan huruf b dalam Pasal ini ditambah dengan sanksi administrasi berupa bunga sebesar 2 % (dua persen) setiap bulan untuk paling lama 15 (lima belas) bulan sejak saat terutangnya pajak.
+(3) SKPD yang tidak atau kurang dibayar setelah jatuh tempo pembayaran dikenakan sanksi administrasi berupa bunga sebesar 2 % (dua persen) sebulan, dan ditagih melalui STPD.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

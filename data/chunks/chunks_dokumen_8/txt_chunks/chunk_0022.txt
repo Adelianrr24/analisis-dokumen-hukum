@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0022
+NOMOR URUT GLOBAL : 22
+PERDA             : No. 2 Tahun 2006
+ZONA              : ISI
+BAB               : BAB XIV — KETENTUAN PIDANA
+PASAL             : Pasal 18
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 59
+======================================================================
+
+Pasal 18 (1) Pelanggaran atas Peraturan Daerah ini diancam dengan hukuman kurungan selama-lamanya 6 (enam) bulan atau denda sebanyak-banyaknya Rp.
+50.000.000,- (lima puluh juta rupiah); (2) Denda dimaksud ayat (1) Pasal ini disetor seluruhnya ke Kas Daerah; (3) Tanpa mengurangi ketentuan dimaksud pada ayat (1) Pasal ini, maka barang bekas layak pakai yang tidak dilengkapi dengan Izin sebagaimana dimaksud
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

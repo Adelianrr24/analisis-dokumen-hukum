@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0023
+NOMOR URUT GLOBAL : 23
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB XIV — KETENTUAN PERALIHAN
+PASAL             : Pasal 20
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 35
+======================================================================
+
+Pasal 20 (1) Selambat-lambatnya tiga bulan sejak diundangkannya Peraturan Daerah ini, diadakan pemilihan pengurus untuk membentuk pengurus sebagaimana dimaksud Pasal 19.
+(2) Camat dan Lurah memfasilitasi terlaksananya pemilihan pengurus sebagaimana dimaksud ayat (1) Pasal ini.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

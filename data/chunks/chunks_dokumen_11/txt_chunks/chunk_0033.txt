@@ -1,0 +1,28 @@
+======================================================================
+CHUNK ID          : chunk_0033
+NOMOR URUT GLOBAL : 33
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB XI — TATACARA PEMERIKSAAN
+PASAL             : Pasal 31
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 145
+======================================================================
+
+Pasal 31 (1) Wajib Pajak dapat mengajukan keberatan hanya kepada Walikota atau Pejabat yang ditunjuk atas suatu : 1.a.
+SKPD; 1.b.
+SKPDKB; 1.c.
+SKPDKBT; 1.d.
+SKPDLB; 1.e.
+SKPDN.
+(2) Permohonan keberatan sebagaimana dimaksud pada ayat (1) dalam Pasal ini harus disampaikan secara tertulis dalam Bahasa Indonesia paling lama 3 (tiga) bulan sejak tanggal SKPD, SKPDKB, SKPDKBT, SKPDLB, dan SKPDNditerima oleh Wajib Pajak, kecuali apabila Wajib Pajak dapat dipenuhi karena keadaan diluar kekuasaannya.
+(3) Walikota atau Pejabat, dalam jangka waktu paling lama 12 (dua belas) bulan sejak tanggal surat permohonan keberatan sebagaimana dimaksud pada ayat (2) dalam Pasal ini diterima sudah memberikan keputusan; (4) Apabila setelah lewat 12 (dua belas) bulan sebagaimana dimaksud pada ayat (3) dalam Pasal ini, Kepala Daerah atau Pejabat tidak memberikan keputusan, permohonan keberatan dianggap dikabulkan; (5) Pengajuan keberatan sebagaimana dimaksud pada ayat (1) dalam Pasal ini tidak menunda kewajiban membayar pajak.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

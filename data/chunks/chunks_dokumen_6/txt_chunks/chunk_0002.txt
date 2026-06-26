@@ -1,0 +1,33 @@
+======================================================================
+CHUNK ID          : chunk_0002
+NOMOR URUT GLOBAL : 2
+PERDA             : No. 2 Tahun 1964
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Mengingat
+JUMLAH TOKEN      : 268
+======================================================================
+
+1.
+Undang-undang No.
+29 Tahun 1959 tentang Pembentukan Daerah-daerah Tingkat II Sulawesi (Lembaran Negara Republik Tahun 1959 No.
+74, Tambahan Lembaran Negara No.
+1822); 2.
+Undang-undang No.
+13 Tahun 1964 tentang penetapan undang-undang Nomor 2 tahun 1964 tentang Pembentukan daerah Tingkat I Sulawesi Tengah dan daerah Tingkat I Sulawesi Tenggara dengan mengubah Undang-Undang Nomor 47 Tahun 1960 tentang Pembentukan Dareah Tingkat I Sulawesi Utara Tengah dan daerah Tingkat I Sulawesi Selatan-Tenggara menjadi Undang-undang (Lembaran Negara Republik Indonesia Nomor 2687): 3.
+Undang undang Nomor 22 Tahun 1999 tentang Pemerintahan daerah (Lembaran Negara Republik Indonesia tahun 1999 Nomor Nomor 60, Tambahan Lembaran Negara RepublikIndonesia Nomor 3839); 4.
+Peraturan Pemerintah Republik Indonesia Nomor 51 tahun 1971 tentang Perubahan Batas-batas daerah Kotamadya Makassar dan Kabupaten-kabupaten Gowa, Maros dan Pangkajene dan Kepulauan dalam Lingkungan daerah Propinsi Sulawesi Selatan (Lembaran Negara Republik Indonesia tahun 1971 nomor 65, tamabahan Lembaran Negara Republik Indonesia Nomor 2970); 5.
+Peraturan Pemerintah Republik Indonesia Nomor 6 Tahun 1988 tentang Koordinasi Kegiatan Instansi Vertikal di daerah (Lembaran Negara Republik Indonesia tahu n 1988 Nomor 10, Tambahan Lembaran Negara Republik Indonesia Nomor 3373); 6.
+Peraturan Pemerintah Republik Indonesia Nomor 45 Tahun 1992 tentang Penyelenggaraan Otonomi Daerah Dengan Titik Berat Pada Daerah Tingkat II ( Lembaran Negara Republik Indonesia Tahun 1992 Nomor 77, Tambahan Lembaran Negara Republik Indonesia Tahun 1992 Nomor 77, Tambahan Lembaran Negara Republik Indonesia Nomor 3487); 7.
+Peraturan Pemerintah Nomor 86 tahun 1999 tentang Perubahan Nama Kota ujung Pandang Menjadi Kota Makassar Dalam Wilayah Propinsi Sulawesi Selatan (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 193); 8.
+Keputusan Menteri Dalam Negeri Nomor 84 Tahun 1993 tentang Bentuk Peraturan Daerah Perubahan.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

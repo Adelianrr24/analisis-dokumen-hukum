@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0004
+NOMOR URUT GLOBAL : 4
+PERDA             : No. 10 Tahun 2006
+ZONA              : ISI
+BAB               : BAB II — PEMBERIAN BANTUAN KEUANGAN
+PASAL             : Pasal 2
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 42
+======================================================================
+
+Pasal 2 (1) Bantuan diberikan kepada Partai Politik yang mendapatkan kursi DPRD hasil Pemilihan Umum Tahun 2004 untuk menunjang kegiatan dan kelancaran administrasi dan secretariat Partai Politik; (2) Bantuan sebagaimana dimaksud pada ayat (1) diberikan setiap Tahun Anggaran dan ditetapkan dalam APBD.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,54 @@
+======================================================================
+CHUNK ID          : chunk_0005
+NOMOR URUT GLOBAL : 5
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB I — KETENTUAN UMUM
+PASAL             : Pasal 1
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 342
+======================================================================
+
+Pasal 1 Dalam peraturan ini yang dimaksud dengan : 1.
+Daerah adalah Daerah Kota Makassar.
+2.
+Pemerintah Daerah adalah Kepala Daerah sebagai unsur penyelenggara Pemerintahan Daerah yang memimpin pelaksanaan urusan pemerintahan yang menjadi kewenangan Daerah Otonom.
+3.
+Walikota adalah Walikota Makassar.
+4.
+Dewan Perwakilan Rakyat Daerah yang selanjutnya disingkat DPRD adalah Lembaga Perwakilan Rakyat Daerah yang berkedudukan sebagai unsur penyelenggara Pemerintah Daerah.
+5.
+Penduduk Kota adalah penduduk yang bertempat tinggal tetap dalam Kota Makassar dan memiliki identitas kependudukan yang sah yang dibuktikan dengan Kartu Tanda Penduduk.
+6.
+Penduduk miskin adalah penduduk Kota Makassar yang kondisi sosial ekonominya berada dibawah garis kemiskinan yang dibuktikan dengan surat keterangan dari pejabat yang berwenang sesuai dengan ketentuan Perundang-undangan.
+7.
+Bantuan Hukum adalah jasa hukum yang diberikan oleh Pemberi Bantuan Hukum secara cuma-cuma kepada Penerima Bantuan Hukum.
+8.
+Penerima Bantuan Hukum adalah orang atau kelompok orang miskin.
+9.
+Pemberi Bantuan Hukum adalah Lembaga Bantuan Hukum atau organisasi kemasyarakatan yang memberi layanan Bantuan Hukum yang telah terakreditasi oleh Kementerian Hukum dan HAM Republik Indonesia.
+10.
+Pemohon Bantuan Hukum adalah orang, kelompok orang miskin atau kuasanya yang tidak termasuk Pemberi Bantuan Hukum, atau keluarganya yang mengajukan permohonan Bantuan Hukum.
+11.
+Advokat adalah orang yang berprofesi memberi jasa hukum, baik di dalam maupun di luar Pengadilan yang memenuhi persyaratan berdasarkan ketentuan UndangUndang Nomor 18 Tahun 2003 tentang Advokat.
+12.
+Litigasi adalah proses penanganan perkara hukum yang dilakukan melalui jalur pengadilan untuk menyelesaikannya.
+13.
+Non Litigasi adalah proses penanganan perkara hukum yang dilakukan di luar jalur pengadilan untuk menyelesaikannya.
+14.
+Anggaran Pendapatan dan Belanja Daerah yang selanjutnya disingkat APBD adalah Rencana keuangan tahunan yang ditetapkan sebagai Peraturan Daerah.
+15.
+Anggaran Penyelenggaraan Bantuan Hukum adalah alokasi APBD untuk Penyelenggaraan Bantuan Hukum yang sesuai dengan maksud Undang-Undang Nomor 16 Tahun 2011 Tentang Bantuan Hukum.
+16.
+Anggaran Bantuan Hukum adalah alokasi Anggaran Penyelenggaraan Bantuan Hukum kepada Pemberi Bantuan Hukum yang lulus Verifikasi dan Akreditasi sebagai biaya yang ditetapkan oleh Pemerintah Kota untuk menjadi acuan pelaksanaan Bantuan hukum.
+17.
+Kode Etik Advokat adalah kode etik yang ditetapkan oleh organisasi profesi advokat yang berlaku bagi advokat.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

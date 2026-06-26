@@ -1,0 +1,20 @@
+{
+  "input_dir": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/hasil preprocessing",
+  "metadata": {
+    "jenis": "Peraturan Daerah",
+    "instansi": "WALIKOTA MAKASSAR",
+    "nomor": "13",
+    "tahun": "2002",
+    "tentang": "PAJAK PARKIR BAGIAN HUKUM SEKRETARIAT DAERAH KOTA MAKASSAR TAHUN 2002 LEMBARAN DAERAH KOTA MAKASSAR NOMOR 59 TAHUN 2002 SERI B NOMOR: PERATURAN DAERAH KOTA MAKASSAR NOMOR : 13 Tahun 2002 180.05/2008 TENTANG PAJAK PARKIR"
+  },
+  "total_unit": 48,
+  "total_chunk": 48,
+  "rata_token": 103.4,
+  "min_token": 6,
+  "maks_token": 613,
+  "output": {
+    "json": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/hasil preprocessing\\chunks_lengkap.json",
+    "csv": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/hasil preprocessing\\chunks_ringkas.csv",
+    "txt_dir": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/hasil preprocessing\\txt_chunks"
+  }
+}

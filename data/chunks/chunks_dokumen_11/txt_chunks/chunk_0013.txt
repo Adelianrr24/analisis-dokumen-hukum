@@ -1,0 +1,32 @@
+======================================================================
+CHUNK ID          : chunk_0013
+NOMOR URUT GLOBAL : 13
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB IV — WILAYAH DAN TATA CARA PEMUNGUTAN
+PASAL             : Pasal 11
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 269
+======================================================================
+
+Pasal 11 (1) Dalam jangka waktu 5 (lima) tahun sesudah saat terutang pajak Walikota dapat menerbitkan : 1.a.
+SKPDKB dalam hal : 1).
+Apabila berdasarkan hasil pemeriksaan atau keterangan lain pajak yang terutang tidak atau kurang bayar; 2).
+Apabila SPTPD tidak disampaikan kepada Walikota dalam jangka waktu tertentu dan setelah ditegur secara tertulis; 3).
+Apabila kewajiban mengisi SPTPD tidak dipenuhi pajak yang dihitung secara jabatan.
+1.b.
+SKPDKBT apabila ditemukan data baru dan atau data yang semula belum terungkap yang menyebabkan penambahan pajak yang terutang; 1.c.
+SKPD Nihil apabila jumlah pajak yang terutang sama besarnya dengan jumlah kredit pajak atau pajak tidak terutang dan tidak ada kredit pajak.
+(2) Jumlah kekurangan pajak yang terutang dalam SKPDKB sebagaimana dimaksud pada yata (1) huruf a, angka 1 dan angka 2 dalam Pasal ini dikenakan sanksi adminstarsi berupa bunga sebesar 2 % (dua persen) sebelum dihitung dari pajak yang kurang atau terlambat dibayar untuk jangka waktu paling lama 24 (dua puluh empat) bulan dihitung sejak terutangnya pajak.
+(3) Jumlah kekurangan pajak yang terutang dalam SKPDKBT sebagaimana dimaksud pada ayat (1) huruf b dalam Pasal ini dikenakan sanksi administrasi berupa kenaikan sebesar 100 % (seratus persen) dari jumlah kekurangan pajak tersebut.
+(4) Kenaikan sebagaimana dimaksud pada ayat (3) dalam Pasal ini dikenakan apabila wajib pajak melaporkan sendiri sebelum dilakukan tindakan pemeriksaan.
+(5) Jumlah pajak yang terutang dalam SKPDKB sebagaimana dimaksud pada ayat (1) huruf a angka 3 dalam Pasal ini dikenakan sanksi administrasi berupa bunga sebesar 2 % (dua persen) sebulan dihitung dari pajak yang kurang atau terlambat dibayar untuk jangka waktu paling lama 24 (dua puluh empat) bulan dihitung sejak saat terutang pajak.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

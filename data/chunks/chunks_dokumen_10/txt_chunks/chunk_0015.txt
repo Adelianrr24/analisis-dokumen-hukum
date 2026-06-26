@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0015
+NOMOR URUT GLOBAL : 15
+PERDA             : No. 14 Tahun 1992
+ZONA              : ISI
+BAB               : BAB VIII — KETENTUAN PENUTUP
+PASAL             : Pasal 12
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 58
+======================================================================
+
+Pasal 12 Peraturan Daerah ini mulai berlaku pada tanggal diundang.
+Agar setiap orang mengetahui, memerintahkan Pengundangan Peraturan Daerah ini dengan penempatannya dalam Lembaran Daerah.
+Ujung Pandang, 1 Mei 1992 DEWAN PERWAKILAN RAKYAT WALIKOTAMADYA DAERAH KOTAMADYA KEPALA DAERAH TINGKAT II DAERAH TINGKAT IIUJUNG PANDANG UJUNG PANDANG, KETUA, CAP/TTD CAP/TTD Drs.H.MUH.ARSYAD ABU S U H W A H Y O
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

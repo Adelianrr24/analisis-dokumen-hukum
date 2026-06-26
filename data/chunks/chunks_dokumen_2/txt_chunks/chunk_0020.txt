@@ -1,0 +1,36 @@
+======================================================================
+CHUNK ID          : chunk_0020
+NOMOR URUT GLOBAL : 20
+PERDA             : No. 1 Tahun 1998
+ZONA              : PENUTUP
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Pengesahan
+JUMLAH TOKEN      : 357
+======================================================================
+
+Ditetapkan di Ujung Pandang Pada Tanggal 7 Juli 1997 DEWAN PERWAKILAN RAKYAT DAERAH KOTAMADYA DAERAH TINGKAT II WALIKOTAMADYA KEPALA DAERAH UJUNG PANDANG TINGKAT II UJUNG PANDANG KETUA, ttd ttd H.
+A.
+MALIK B.
+MASRY H.
+M YAHYA PATU Disahkan oleh Gubernur Kepala Daerah Tingkat I Sulawesi Selatan dengan Surat Keputusan Nomor : 98/I/TAHUN 1998 Tanggal : 28 Januari 1998 Diundangkan dalam Lembaran Daerah Kotamadya Daerah Tingkat II Ujung Pandang Nomor : 1 Tahun 1998 Seri B Nomor 1 Tanggal : 4 Februari 1998 SEKRETARIAT WILAYAH KOTAMADYA DAERAH TINGKAT II UJUNG PANDANG.
+Drs.
+H.
+MAPPATOBA Pangkat : Pembina Utama Madya Nip : 010 027 065 PENJELASAN ATAS PERATURAN DAERAH KOTAMADYA DAERAH TINGKAT II UJUNG PANDANG NOMOR 26 TAHUN 1997 TENTANG KLASIFIKASI DAN DISPENSASI JALAN DAERAH DALAM KOTAMADYA DAERAH TINGKAT II UJUNG PANDANG I.
+PENJELASAN UMUM Bahwa sejalan dengan perkembangan pembangunan di Kotamadya Daerah Tingkat II Ujung Pandang yang ditandai dengan laju pembangunan disegala sector kehidupan, maka sector lalu lintas angkutan barang maupun angkutan orang semakin meningkat pula perlu diimbangi dengan penyediaan sarana dan prasarana jalan yang sebanding dengan kebutuhan dalam kondisi terpelihara/terawatt baik.
+Untuk menjaga agar jalan-jalan Daerah tetap terpelihara/terawat baik, maka Pemerintah Daerah menganggap perlu untuk membuat Peraturan Daerah sebagai ketentuan pelaksanaan dari peraturan perundang-undangan yang lebih tinggi tingkatannya, agar jalan-jalan Daerah benar-benar digunakan oleh kendaraan yang Muatan Sumbu Tertinggi (MST) sesuai klasifikasi jalan yang ditetapkan oleh pejabat yang berwenang dalam hal ini Menteri Perhubungan.
+Dalam kedaan yang khusus sifatnya, diberikan dispensasi jalan bagi kendaraan yang akan mempergunakan jalan yang bukan klasnya, untuk suatu keperluan pengangkutan barang maupun orang, kepada pemilik kendaraan yang bersangkutan dikenakan retribusi dispensasi jalan untuk digunakan sebagai biaya perbaikan/perawatan jalan.
+Sehubungan dengan hal tersebut diatas, maka Pemerintah Daerah memandang perlu untuk Menetapkan suatu Peraturan Daerah baru yang mengatur tentang Klasifikasi dan Dispensasi Jalan Daerah Dalam Kotamadya Daerah Tingkat II Ujung Pandang.
+II.
+PENJELASAN Pasal DEMI Pasal Pasal 1 : Cukup Jelas.
+Pasal 2 : Penetapan Klas-klas Jalan Daerah dimaksud Peraturan Daerah ini adalah Surat Keputusan Kepala Daerah yang mengatur bahwa masing-masing jalan-jalan Daerah yang ada tergolong dalam Klas Jalan tertentu sesuai Klasifikasi yang ditetapkan Menteri Perhubungan.
+Pasal 3 s/d 16 : Cukup Jelas.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

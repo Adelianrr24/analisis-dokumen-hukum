@@ -1,0 +1,25 @@
+======================================================================
+CHUNK ID          : chunk_0001
+NOMOR URUT GLOBAL : 1
+PERDA             : No. 2 Tahun 1964
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Menimbang
+JUMLAH TOKEN      : 139
+======================================================================
+
+a.
+bahwa dengan kembalinya nama Makassar yang memiliki latar belakang sejarah, social budaya, social politik, ekonomi, dan agama yang diimplementasikan dalam berbagai dimensi kehidupan yang dapat dibanggakan dimasa lalu, maka hari jadi Kota Makassar yang selama ini dihitung dari saat Stadsgemeente Makassar sebagai daerah berpemerintahan berdiri sendiri, perlu dikaji kembali guna menemukan hari jadi yang lebih bersesuaian dengan keberadaan Kota Makassar masa lalu, kini dan masa depan; a.
+bahwa hari jadi Kota Makassar dimaksud huruf a sebagai jati diri Kota Makassar dan diharapkan dapat menjadi motivasi untuk lebih memacu pembangunan Kota Makassar bagi kepentingan peningkatan kesejahteraan masyarakat, dipilih dari momentum atau kejadian penting berdasarkan kebenaran sejarah dimasa lalu.
+b.
+bahwa tanggal 9 Nopember 1607 sebagian momentum atau kejadian penting dalam sejarah Makassar dipandang patut untuk dipertimbangkan untuk ditetapkan sebagai hari jadi Kota Makassar dengan suatu Peraturan daerah Kota Makassar.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

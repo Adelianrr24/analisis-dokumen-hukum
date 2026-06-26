@@ -1,0 +1,26 @@
+======================================================================
+CHUNK ID          : chunk_0017
+NOMOR URUT GLOBAL : 17
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB XI — PEMBERHENTIAN PENGURUS
+PASAL             : Pasal 14
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 47
+======================================================================
+
+Pasal 14 Pengurusan berhenti apabila : a.
+Berakhirnya masa bakti sebagaimana dimaksud Pasal setelah terpilih pengurus baru; b.
+Dijatuhi hukuman pidana karena melakukan tindak pidana kejahatan berdasarkan putusan pengadilan yang berkekuatan hukum tetap; c.
+Meninggal dunia; d.
+Menyatakan mengundurkan diri; e.
+Tidak berdomisili lagi di wilayah kerjanya.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

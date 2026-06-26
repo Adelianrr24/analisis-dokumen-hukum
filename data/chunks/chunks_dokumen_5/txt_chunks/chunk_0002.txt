@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0002
+NOMOR URUT GLOBAL : 2
+PERDA             : No. 5 Tahun 1986
+ZONA              : PEMBUKA
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Memutuskan
+JUMLAH TOKEN      : 28
+======================================================================
+
+Menetapkan: PERATURAN DAERAH KOTAMADYADAERAH RINGKAR II UJUNG PANDANG TENTANG PENYERTAAN MODAL PEMERINTAH DAERAH KOTAMADYA DAERAH TINGKAT II UJUNG PANDANG DALAM PENDIRIAN PERUSAHAAN PERSEROAN (PERSERO) KAWASAN INDUSTRI UJUNG PANDANG.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

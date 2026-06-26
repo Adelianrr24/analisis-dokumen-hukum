@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0005
+NOMOR URUT GLOBAL : 5
+PERDA             : No. 14 Tahun 1992
+ZONA              : ISI
+BAB               : BAB II — NAMA DAN LOKASI
+PASAL             : Pasal 2
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 61
+======================================================================
+
+Pasal 2 (1) Pusat Pergudangan di Kotamadya Ujung Pandang disebut dengan nama Pusat Pergudanagan Makassar dan berlokasi di Lingkungan Bontoa dan Parangloe Kelurahan Bira Kecamatan Biringkanaya; (2) Terminal Cargo Pemerintah Kotamadya Daerah Tingkat II Ujung Pandang yang luasnya kurang lebih 15.85 Ha, disebut dengan Nama Terminal Cargo PEMDA dan berlokasi didalam Pusat Pergudangan Makassar sebagaimana dimaksud pada ayat (1) Pasal ini.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

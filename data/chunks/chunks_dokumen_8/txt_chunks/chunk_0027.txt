@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0027
+NOMOR URUT GLOBAL : 27
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB XVI — KETENTUAN PENUTUP
+PASAL             : Pasal 24
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 26
+======================================================================
+
+Pasal 24 Peraturan Daerah ini mulai berlaku pada tanggal diundangkan Agar setiap orang mengetahui, memerintahkan pengundangan Peraturan Daerah ini dengan menempatkan dalam Lembaran Daerah Kota Makassar
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0009
+NOMOR URUT GLOBAL : 9
+PERDA             : No. 2 Tahun 2006
+ZONA              : ISI
+BAB               : BAB III — NAMA, OBYEK, DAN WAJIB RETRIBUSI
+PASAL             : Pasal 6
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 18
+======================================================================
+
+Pasal 6 Wajib retribusi adalah orang atau badan hokum yang menurut Peraturan Daerah ini diwajibkan untuk membayar retribusi.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

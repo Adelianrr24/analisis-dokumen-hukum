@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0010
+NOMOR URUT GLOBAL : 10
+PERDA             : No. 14 Tahun 1992
+ZONA              : ISI
+BAB               : BAB IV — R E T R I B U S I
+PASAL             : Pasal 7
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 22
+======================================================================
+
+Pasal 7 Besarnya tarif pergudangan, tariff parker, dan tariff sarana lainnya didalam Terminal Cargo Pemda adalah sebagaimana tercantum dengan Peraturan Daerah ini.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

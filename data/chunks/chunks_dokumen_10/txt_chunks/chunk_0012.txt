@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0012
+NOMOR URUT GLOBAL : 12
+PERDA             : No. 14 Tahun 1992
+ZONA              : ISI
+BAB               : BAB VI — KETENTUAN PENYIDIKAN
+PASAL             : Pasal 9
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 14
+======================================================================
+
+Pasal 9 (1) Selain oleh Peyidik Utama, Penyidikan atas tindakan pidana sebagaimana dimaksud dalam
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

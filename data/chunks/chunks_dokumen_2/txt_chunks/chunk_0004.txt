@@ -1,0 +1,31 @@
+======================================================================
+CHUNK ID          : chunk_0004
+NOMOR URUT GLOBAL : 4
+PERDA             : No. 1 Tahun 1998
+ZONA              : ISI
+BAB               : BAB I — KETENTUAN UMUM
+PASAL             : Pasal 1
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 184
+======================================================================
+
+Pasal 1 Dalam Peraturan Daerah ini yang dimaksud dengan : a.
+Daerah adalah Kotamadya Daerah Tingkat II Ujung Pandang; b.
+Pemerintah Daerah adalah Pemerintah Kotamadya Daerah Tingkat II Ujung Pandang ; c.
+Kepala Daerah adalah Walikotamadya Kepala Daerah Tingkat II Ujung Pandang d.
+Dinas Lalu Lintas dan Angkutan Jalan adalah Dinas Lalu Lintas dan Angkutan Jalan Kotamadya Daerah Tingkat II Ujung Pandang; e.
+Dinas Pekerjaan Umum adalah Dinas Pekerjaan Umum Kotamadya Daerah Tingkat II Ujung Pandang; f.
+Kas Daerah adalah Kas Kotamadya Daerah Tingkat II Ujung Pandang; g.
+Kas Daerah adalah jalan Kotamadya yang berada dalam wilayah Kotamadya Daerah Tingkat II Ujung Pandang; h.
+Dispensasi Jalan adalah Kebijaksanaan/pengecualian yang diberikan oleh Kepala Daerah kepada Pemilik dan atau pengguna kendaraan bermotor yang mempunyai Muatan Sumbu Terbert (MST) dan atau dimensi melampaui ketentuan yang berlaku memakai jalan Daerah; i.
+Pemohon adalah orang atau badan Hukum yang neniliki/mempergunakan kendaraan bermotor untuk mengangkut orang atau barang; j.
+Barang adalah barang-barang vital (obat-obatan), barang-barang kebutuhan pokok sehari-hari dikenal dengan Bahan Bangunan (antara lain batu gunung, pasir, batu merah, semen air, tanah, listrik, kapur, genteng, kayu, keramik dan lain-lain sejenisnya).
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

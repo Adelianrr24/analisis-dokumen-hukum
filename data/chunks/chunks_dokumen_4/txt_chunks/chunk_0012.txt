@@ -1,0 +1,22 @@
+======================================================================
+CHUNK ID          : chunk_0012
+NOMOR URUT GLOBAL : 12
+PERDA             : No. 10 Tahun 2006
+ZONA              : ISI
+BAB               : BAB VIII — KETENTUAN PENUTUP
+PASAL             : Pasal 10
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 25
+======================================================================
+
+Pasal 10 Perturan Daerah ini mulai berlaku sejak tanggal diundangkan.
+Agar setiap orang dapat menetahui, memrintahkan pengundangan Peraturan Daerah ini dengan penempatannya dalam Lembaran Daerah.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

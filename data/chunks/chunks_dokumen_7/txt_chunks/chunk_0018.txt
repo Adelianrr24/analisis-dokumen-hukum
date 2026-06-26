@@ -1,0 +1,24 @@
+======================================================================
+CHUNK ID          : chunk_0018
+NOMOR URUT GLOBAL : 18
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB XII — SUMBER DANA
+PASAL             : Pasal 15
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 32
+======================================================================
+
+Pasal 15 Sumber dana LPM, RW, dan RT melaui : a.
+Partisipasi masyarakat di wilayahnya; b.
+Bantuan Pemerintah , Pemerintah Propinsi , Pemerintah Kota; c.
+Lain-lain bantuan yang sah dan tidak mengikat.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

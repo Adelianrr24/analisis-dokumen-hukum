@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0010
+NOMOR URUT GLOBAL : 10
+PERDA             : No. 10 Tahun 2006
+ZONA              : ISI
+BAB               : BAB VII — LAPORAN PENGGUNAAN BANTUAN KEUANGAN
+PASAL             : Pasal 8
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 9
+======================================================================
+
+Pasal 8 Bentuk laporan penggunaan bantuan sebagaimana dimaksud pada
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

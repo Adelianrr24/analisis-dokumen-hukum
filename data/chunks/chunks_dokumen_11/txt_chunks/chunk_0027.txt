@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0027
+NOMOR URUT GLOBAL : 27
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB VI — TATA CARA PEMBAYARAN DAN PENAGIHAN
+PASAL             : Pasal 25
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 24
+======================================================================
+
+Pasal 25 Setelah Kantor Lelang Negara Menetapkan hari, tanggal, jam, dan tempat pelaksanaan lelang, juru sita memberitahukan dengan segera secara tertulis kepada Wajib pajak.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

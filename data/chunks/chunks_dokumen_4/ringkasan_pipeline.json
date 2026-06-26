@@ -1,0 +1,20 @@
+{
+  "file_input": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/data/dokumen perda/perda_04.pdf",
+  "metadata": {
+    "jenis": "Peraturan Daerah",
+    "instansi": "WALIKOTA MAKASSAR",
+    "nomor": "10",
+    "tahun": "2006",
+    "tentang": "Bantuan Keuangan Kepada Partai Politik perlu Menetapkan Peraturan Daerah Kota Makassar tentang Bantuan Keuangan Partai Politik. Mengingat : 1. Undang-undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah-daerah Tingkat II di Sulawesi (Lembaran Negara Republik Indonesia Tahun 1959 Nomor 74, Tambahan Lembaran Negara Republik Indonesia Nomor 1822); 2. Undang-undang Nomor 31 Tahun 2002 tentang Partai Politik (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 138, Tambahan Lembaran Negara Republik Indonesia Nomor 4251); 3. Undang-undang Nomor 12 Tahun 2003 tentang Pemelihan Umum Anggota DPR, DPD dan DPRD (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 37, Tambahan Lembaran Negara Republik Indonesia Nomor 4277); 4. Undang-undang Nomor 10 Tahun 2004 tentang Pembentukan Peraturan Perundang-undangan (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 53, Tambahan Lembaran Negara Republik Indonesia Nomor 4389) ; 5. Undang-undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437); 6. Peraturan Pemerintah Nomor 51 Tahun 1971 tentang Perubahan Batas-batas Daerah Kota Makassar dan Kabupaten-kabupaten Gowa, Maros dan Pangkajene dan Kepulauan dalam Lingkungan Daerah Propinsi Sulawesi Selatan (Lembaran Negara Republik Indonesia Nomor 65 Tahun 1971, Tambahan Lembaran Negara Republik Indonesia Nomor 2970); 7. Peraturan Pemerintah Nomor 86 Tahun 1999 tentang Perubahan Nama Kota Ujung Pandang menjadi Kota Makassar dalam Wilayah Propinsi Sulawesi Selatan (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 193); 8. Peraturan Pemerintah Nomor 29 Tahun 2005 tentang Bantuan Keuangan Kepada Partai Politik (Lembaran Negara Republik Indonesia Nomor 62, Tambahan Lembaran Negara Republik Indonesia Tahun 2005 Nomor 4513); 9. Peraturan Menteri Dalam Negeri Nomor 32 Tahun 2005 tentang Pedoman Pengajuan, Penyerahan dan Laporan Penggunaan Bantuan Keuangan Kepada Partai Politik; 10. Peraturan Daerah Kota Makassar Nomor 12 Tahun 2005 tentang Pembentukan, Susunan Organisasi dan Tata Kerja Kantor Kesatuan Bangsa Kota Makassar (Lembaran Daerah Kota Makassar Nomor 13 Tahun 2005 Sri D Nomor 9)."
+  },
+  "total_unit": 13,
+  "total_chunk": 14,
+  "rata_token": 122.6,
+  "min_token": 9,
+  "maks_token": 380,
+  "output": {
+    "json": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/chunks_lengkap.json",
+    "csv": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/chunks_ringkas.csv",
+    "txt_dir": "D:/KULIAH ADEL/SEMESTER 6/NLP/praktikum/venv39/projek akhir/txt_chunks"
+  }
+}

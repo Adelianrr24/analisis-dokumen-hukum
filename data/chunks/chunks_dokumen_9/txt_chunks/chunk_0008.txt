@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0008
+NOMOR URUT GLOBAL : 8
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB III — RUANG LINGKUP
+PASAL             : Pasal 4
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 82
+======================================================================
+
+Pasal 4 (1) Bantuan hukum diberikan kepada setiap orang atau kelompok orang miskin yang menghadapi masalah hukum yang dibuktikan dengan Kartu tanda Penduduk Kota.
+(2) Orang miskin atau kelompok orang miskin sebagaimana dimaksud pada ayat (1) meliputi setiap orang atau kelompok orang yang kondisi sosial ekonominya berada dibawah garis kemiskinan yang dibuktikan dengan surat keterangan dari Lurah dan diketahui oleh camat.
+(3) Bantuan hukum sebagaimana dimaksud pada ayat (1) meliputi masalah hukum keperdataan, pidana, dan tata usaha negara baik litigasi maupun nonlitigasi.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

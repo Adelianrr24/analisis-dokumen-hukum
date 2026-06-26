@@ -1,0 +1,29 @@
+======================================================================
+CHUNK ID          : chunk_0009
+NOMOR URUT GLOBAL : 9
+PERDA             : No. 2 Tahun 1964
+ZONA              : PENUTUP
+BAB               :  — 
+PASAL             : 
+SUB BAGIAN        : Pengesahan
+JUMLAH TOKEN      : 380
+======================================================================
+
+Ditetapkan di : Pada Tanggal : WALIKOTA MAKASSAR, ttd H.B.
+AMIRUDDIN MAULA Diundangkan Dalam Lembaran Daerah Kota Makassar Nomor : 2 tahun 2000 Seri D Nomor 2 Tanggal : 2 Maret 2000 SEKRETARIS DAERAH KOTA, H.M.
+FARID SUAIB Pangkat : Pembina Tk.I Nip.
+: 010 057 203 P E N J E L A S A N A T A S PERATURAN DAERAH KOTA MAKASSAR NOMOR 1 TAHUN 2000 TENTANG PENETAPAN HARI JADI KOTA MAKASSAR 1.
+PENJELASAN UMUM : Bahwa selama ini tanggal 1 April setiap tahunnya diperingati sebagai hari jadi Kota Makassar yang dahulu disebut sebagai Kotapraja Makassar / Kotamadya daerah Tingkat II Ujung pandang, dihitung dari saat Stadsgemeente Makassar sebagai daerah yang berpemerintahan berdiri sendiri.
+Makassar sebagai tempat kedudukan Pemerintahan Kota Makassar (dahulu Kotapraja Makassar/Kotamadya daerah Tingkat II Ujung pandang)dan Makassar sebagai Ibu kota Propinsi Sulawesi Selatan dengan wilayah sebagaimana dimaksud dalam Peraturan Pemerintah Republik Indonesia Nomor 51 Tahun 1971 tentang Perubahaan Batas- atas Daerah Kotamadya Makassar dan Kabupaten kabupaten Gowa,Maros dan Pangkajene dan Kepulauan Dalam Lingkungan Daerah Propinsi Sulawesi Selatan yang namanya diubah dari Kota Ujung Pandang menjadi Kota Makassar,tanpa perubahan luas wilayah berdasarkan Peraturan Pemerintah Republik Indonesia Nomor 86 Tahun 1999 tentang Perubahan Kota Ujung Pandang menjadi Kota Makassar dalam Wilayah Propinsi Sulawesi Selatan , memiliki sejarah yang cemerlang dimasa lalu,penetapan hari jadinya tidaklah tepat bila dihitung dari kelahiran Stadsgemeente Makassar karena tidak sesuai dengan keberadaan kota Makassar karena tidak sesuai dengan keberdaan Kota Makassar dimasa lalu,sekarang dan masa depan.
+Untuk menemukan harijadi yang lebih bersesuaiandengan fakta-fakta sejarah masa lalu yang merupakan suatu fenomena yang amat terkait dengan latar belakang budaya,social politik dan ekonomi dimasa sekarang dan masa depan,telah dilakukan pengkajian ulang secara mendalam dengan memperhatikan masukan berbagai kalangan masyarakat.
+Penetapan hari jadi Kota Makassar yang akan diperingati setiap tahun olh Pemrintah Kota dan warga masyarakat,diharapkan dapat menjadi motifasi untuk lebih meningkatkan pembangunan bagi peningkatan kesejahteraan masyarakat Kota Makassar dan lebih memacu perkembangan kehidaupan berbangsa dan bernegara dimasa yang akan dating.
+II.PENJELASAN Pasal DEMI Pasal Pasal 1 : Kota Makassar sebagaimana dimaksud dalam Peraturan Pemerintah Republik Indonesia Nomor 86 Tahun 1999 tentang Perubahan Nama Kota Ujung Pandang Menjadi Kota Makassar Dalam Wilayah Propinsi Sulawesi Selatan adalah yang dahulu bernama Kota Ujung Pandang berdasarakan Perturan Pemerintah Republik Indonesia Nomor 51 Tahun 1971 tentang Perubahan Batas-batas Daerah Kotamadya
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

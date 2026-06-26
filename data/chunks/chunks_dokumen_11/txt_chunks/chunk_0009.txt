@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0009
+NOMOR URUT GLOBAL : 9
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB IV — WILAYAH DAN TATA CARA PEMUNGUTAN
+PASAL             : Pasal 7
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 33
+======================================================================
+
+Pasal 7 Wilayah pemungutan pajak parkir, meliputi tempat-tempat penyelenggara usaha perparkiran swasta dalam Daerah, baik pada tempat-tempat keramaian umum yang bersifat insidentil yang dikelola secara swakarsa maupun bersifat tetap yang menunjang usaha pokoknya.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

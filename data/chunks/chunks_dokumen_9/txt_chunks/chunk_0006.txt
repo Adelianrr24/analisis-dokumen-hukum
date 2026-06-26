@@ -1,0 +1,27 @@
+======================================================================
+CHUNK ID          : chunk_0006
+NOMOR URUT GLOBAL : 6
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB II — ASAS, MAKSUD DAN TUJUAN
+PASAL             : Pasal 2
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 25
+======================================================================
+
+Pasal 2 Penyelenggaraan bantuan hukum dilaksanakan berdasarkan asas : a.
+keadilan; b.
+persamaan di depan hukum; c.
+efektivitas; d.
+efisiensi; e.
+keterbukaan; dan f.
+akuntabilitas.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

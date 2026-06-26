@@ -1,0 +1,23 @@
+======================================================================
+CHUNK ID          : chunk_0020
+NOMOR URUT GLOBAL : 20
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB VI — TATA CARA PEMBAYARAN DAN PENAGIHAN
+PASAL             : Pasal 18
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 75
+======================================================================
+
+Pasal 18 (1) Pembayaran pajak dilakukan di Kas Daerah atau tempat lain yang ditunjuk oleh Walikota sesuai waktu yang ditentukan dalam SPTPD, SKPD, SKPDKB, SKPDKBT, dan STPD.
+(2) Apabila pembayaran pajak dilakukan ditempat lain yang ditunjuk hasil penerimaan pajak harus di setor ke Kas Daerah selambat-lambatnya 1 X 24 jam atau dalam waktu yang ditentukan oleh Walikota.
+(3) Pembayaran pajak sebagaimana dimaksud pada ayat (1) dan ayat (2) dalam Pasal ini dilakukan dengan menggunakan SSPD.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

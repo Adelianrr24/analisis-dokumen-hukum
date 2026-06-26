@@ -1,0 +1,24 @@
+======================================================================
+CHUNK ID          : chunk_0006
+NOMOR URUT GLOBAL : 6
+PERDA             : No. 14 Tahun 1992
+ZONA              : ISI
+BAB               : BAB II — NAMA DAN LOKASI
+PASAL             : Pasal 3
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 81
+======================================================================
+
+Pasal 3 (1) Semua usaha dan kegiatan Pergudangan baik seorang maupun Badan Usaha dalam wilayah Kotamadya Daerah Tingkat II ujung Pandang disatukan pada Pusat Pergudangan Makassar sebagaimana dimaksud pada Pasal 2 ayat (1) Peraturan Daerah ini; (2) Pemindahan usaha dan kegiatan pergudangan sebagaimana dimaksud ayat (1) Pasal ini ditetapkan oleh Kepala Daerah dengan memperhatikan faktor - faktor : a.
+Kemampuan/daya tamping Pusat Pergudangan yang tersedia; b.
+Jenis dan sifat barang perniagaan serta frekwensi gangguan terhadap lingkungan; c.
+Kepadataan lalu Lintas jalan.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

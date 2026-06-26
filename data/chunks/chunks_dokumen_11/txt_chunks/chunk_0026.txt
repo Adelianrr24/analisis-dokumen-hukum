@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0026
+NOMOR URUT GLOBAL : 26
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB VI — TATA CARA PEMBAYARAN DAN PENAGIHAN
+PASAL             : Pasal 24
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 35
+======================================================================
+
+Pasal 24 Setelah dilakukan penyitaan dan wajib Pajak belum juga melunasi utang pajaknya setelah lewat 10 (sepuluh) hari sejak tanggal pelaksanaan Surat perintah melaksanakan penyitaan, Pejabat mengajukan permintaan penetapan tanggal pelelangan kepada Kantor Lelang Negara.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

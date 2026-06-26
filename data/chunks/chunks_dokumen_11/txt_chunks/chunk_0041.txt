@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0041
+NOMOR URUT GLOBAL : 41
+PERDA             : No. 13 Tahun 2002
+ZONA              : ISI
+BAB               : BAB XIII — KETENTUAN LARANGAN DAN PENGAWASAN
+PASAL             : Pasal 38
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 22
+======================================================================
+
+Pasal 38 Pengawasan sebagaimana dimaksud Pasal 37, adalah pengawasan dalam rangka penataan dan pendataan potensi Wajib Pajak secara riil dan tidak investigasi/penyelidikan.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

@@ -1,0 +1,26 @@
+======================================================================
+CHUNK ID          : chunk_0015
+NOMOR URUT GLOBAL : 15
+PERDA             : No. 7 Tahun 2015
+ZONA              : ISI
+BAB               : BAB VI — ANGGARAN BANTUAN HUKUM
+PASAL             : Pasal 11
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 59
+======================================================================
+
+Pasal 11 (1) Sumber anggaran bantuan hukum dibebankan melalui APBD.
+(2) Jumlah anggaran sebagaimana dimaksud pada ayat (1) disesuaikan dengan kemampuan keuangan Pemerintah Daerah.
+(3) Selain sumber anggaran dimaksud pada ayat (1) anggaran bantuan hukum dapat berasal dalam bentuk : a.
+Hibah atau sumbangan; b.
+Sumber pendanaan lain yang sah dan tidak mengikat.
+Bagian Kedua Tata Cara Pengajuan Anggaran
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

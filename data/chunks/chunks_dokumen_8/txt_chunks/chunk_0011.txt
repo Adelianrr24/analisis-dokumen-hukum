@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0011
+NOMOR URUT GLOBAL : 11
+PERDA             : No. 2 Tahun 2006
+ZONA              : ISI
+BAB               : BAB V — PENGGOLONGAN DAN WILAYAH PEMUNGUTAN
+PASAL             : Pasal 8
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 38
+======================================================================
+
+Pasal 8 (1) Retribusi dalam Peraturan Daerah ini ditetapkan sebagai retribusi perizinan teretentu; (2) Retribusi sebagaimana dimaksud ayat (1) Pasal ini, dipungut dalam Daerah; (3) Tata cara pemungutan retribusi dimaksud ayat (i) Pasal ini ditetapkan dengan Peraturan Walikota.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+

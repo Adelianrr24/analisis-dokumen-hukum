@@ -1,0 +1,21 @@
+======================================================================
+CHUNK ID          : chunk_0016
+NOMOR URUT GLOBAL : 16
+PERDA             : No. 22 Tahun 1999
+ZONA              : ISI
+BAB               : BAB X — MAS BAKTI
+PASAL             : Pasal 13
+SUB BAGIAN        : 
+JUMLAH TOKEN      : 13
+======================================================================
+
+Pasal 13 Masa bakti pengurus adalah 5 (lima) tahun terhitung sejak tanggal pemilihan.
+
+----------------------------------------------------------------------
+FORMULIR LABEL NER (diisi oleh pakar)
+----------------------------------------------------------------------
+
+ENTITAS PASAL    >>> 
+ENTITAS INSTANSI >>> 
+ENTITAS OBJEK    >>> 
+
